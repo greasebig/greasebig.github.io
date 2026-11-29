@@ -1,5 +1,105 @@
 [
   {
+    "title": "Show HN: Wwwet – web based webauthn and SSH and et client",
+    "url": "https://github.com/blmarket/wwwet",
+    "source": "github.com",
+    "date": "2026-11-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 6, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50684808",
+    "fetched_at": "2026-11-29T08:56:43Z"
+  },
+  {
+    "title": "Learning Smalltalk with AI after reading a 1981 paper",
+    "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+    "source": "cs.virginia.edu",
+    "date": "2026-11-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from cs.virginia.edu. Hacker News score 10, 2 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50684898",
+    "fetched_at": "2026-11-29T08:56:41Z"
+  },
+  {
+    "title": "Hacker Laws",
+    "url": "https://github.com/dwmkerr/hacker-laws",
+    "source": "github.com",
+    "date": "2026-11-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 32, 4 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50684792",
+    "fetched_at": "2026-11-29T08:56:30Z"
+  },
+  {
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "source": "github.com",
+    "date": "2026-11-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 25, 7 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50685105",
+    "fetched_at": "2026-11-29T08:56:28Z"
+  },
+  {
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "source": "malspark.com",
+    "date": "2026-11-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from malspark.com. Hacker News score 305, 93 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50676752",
+    "fetched_at": "2026-11-29T08:56:45Z"
+  },
+  {
+    "title": "Show HN: Pippin – Message your agents from any device",
+    "url": "https://pippin.chat",
+    "source": "pippin.chat",
+    "date": "2026-11-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from pippin.chat. Hacker News score 42, 23 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50680411",
+    "fetched_at": "2026-11-29T08:56:38Z"
+  },
+  {
+    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "source": "github.com",
+    "date": "2026-11-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 127, 90 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50677861",
+    "fetched_at": "2026-11-29T08:56:36Z"
+  },
+  {
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "source": "xinyadu.github.io",
+    "date": "2026-11-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from xinyadu.github.io. Hacker News score 964, 380 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50676390",
+    "fetched_at": "2026-11-29T08:56:34Z"
+  },
+  {
+    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+    "url": "https://github.com/Zabaca/peat",
+    "source": "github.com",
+    "date": "2026-11-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 80, 13 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50682897",
+    "fetched_at": "2026-11-29T08:56:33Z"
+  },
+  {
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "source": "github.com",
+    "date": "2026-11-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 305, 138 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50682659",
+    "fetched_at": "2026-11-29T08:56:26Z"
+  },
+  {
     "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
     "url": "https://tesseracted.com/experiments-llm-os/",
     "source": "tesseracted.com",
