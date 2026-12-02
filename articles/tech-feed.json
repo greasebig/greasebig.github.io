@@ -1,5 +1,104 @@
 [
   {
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "source": "deepmind.google",
+    "date": "2026-12-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from deepmind.google. Hacker News score 88, 19 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50731215",
+    "fetched_at": "2026-12-02T22:55:06Z",
+    "title_zh": "利用代理和形式化验证寻找更快的量子算法"
+  },
+  {
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "source": "gamemaker.io",
+    "date": "2026-12-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from gamemaker.io. Hacker News score 183, 182 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50729675",
+    "fetched_at": "2026-12-02T22:55:03Z",
+    "title_zh": "GameMaker 采用 Godot 的 AI 政策，希望建立一致性"
+  },
+  {
+    "title": "Truss: A programming language optimized for agent-written software",
+    "url": "https://github.com/finiteloop/truss",
+    "source": "github.com",
+    "date": "2026-12-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 79, 55 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50733838",
+    "fetched_at": "2026-12-02T22:55:01Z",
+    "title_zh": "Truss：一种针对代理编写的软件而优化的编程语言"
+  },
+  {
+    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+    "url": "https://deepmind.google/models/gemma/cellgemma/",
+    "source": "deepmind.google",
+    "date": "2026-12-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from deepmind.google. Hacker News score 558, 108 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50726701",
+    "fetched_at": "2026-12-02T22:54:59Z",
+    "title_zh": "CellGemma – 用于帮助加速发现新型癌症疗法的模型"
+  },
+  {
+    "title": "Laravel Go",
+    "url": "https://github.com/laravel/go",
+    "source": "github.com",
+    "date": "2026-12-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 107, 100 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50733083",
+    "fetched_at": "2026-12-02T22:54:57Z",
+    "title_zh": "Laravel Go"
+  },
+  {
+    "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+    "url": "https://therightsmonster.org/",
+    "source": "therightsmonster.org",
+    "date": "2026-12-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from therightsmonster.org. Hacker News score 22, 18 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50736019",
+    "fetched_at": "2026-12-02T22:54:55Z",
+    "title_zh": "“权利怪兽”：人工智能人格的法律、伦理和科学问题"
+  },
+  {
+    "title": "AI adoption is an org design problem",
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "source": "cottageindustry.ai",
+    "date": "2026-12-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from cottageindustry.ai. Hacker News score 91, 50 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50733215",
+    "fetched_at": "2026-12-02T22:54:53Z",
+    "title_zh": "人工智能的采用是一个组织设计问题"
+  },
+  {
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "source": "dwarkesh.com",
+    "date": "2026-12-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from dwarkesh.com. Hacker News score 340, 176 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50735572",
+    "fetched_at": "2026-12-02T22:54:50Z",
+    "title_zh": "Anthropic和OpenAI应发布其秘密的内部模型"
+  },
+  {
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "source": "lists.zx2c4.com",
+    "date": "2026-12-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from lists.zx2c4.com. Hacker News score 213, 33 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50736464",
+    "fetched_at": "2026-12-02T22:54:48Z",
+    "title_zh": "后量子 WireGuard、WireGuard v2、持续的人工智能发现等等"
+  },
+  {
     "title": "Squashfs: Fix a lot of AI issues and AI style issues",
     "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
     "source": "lkml.iu.edu",
@@ -64,6 +163,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50716345",
     "fetched_at": "2026-12-01T17:36:28Z",
     "title_zh": "人类在一年中最关键的时刻暂停了我们的活动"
+  },
+  {
+    "title": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
+    "url": "https://github.com/hiAndrewQuinn/fork-point",
+    "source": "github.com",
+    "date": "2026-11-30",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 10, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50704833",
+    "fetched_at": "2026-12-02T22:55:08Z",
+    "title_zh": "Show HN：Fork-point——通过回溯到您的第一个错误来练习语言"
   },
   {
     "title": "Usb2shell: Root on Linux from a USB Plug-In",
