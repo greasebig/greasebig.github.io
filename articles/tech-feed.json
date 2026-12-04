@@ -1,5 +1,115 @@
 [
   {
+    "title": "Personal Finance in Claude",
+    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+    "source": "claude.com",
+    "date": "2026-12-04",
+    "repost": true,
+    "summary": "转载 / Curated repost from claude.com. Hacker News score 59, 79 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50754549",
+    "fetched_at": "2026-12-04T02:08:54Z",
+    "title_zh": "克劳德的个人理财"
+  },
+  {
+    "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "source": "drawsolve.com",
+    "date": "2026-12-04",
+    "repost": true,
+    "summary": "转载 / Curated repost from drawsolve.com. Hacker News score 44, 32 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50754860",
+    "fetched_at": "2026-12-04T02:08:51Z",
+    "title_zh": "我放弃大型科技公司而转向人工智能——末日论者和炒作者都错了"
+  },
+  {
+    "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+    "source": "github.com",
+    "date": "2026-12-03",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 262, 86 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50742379",
+    "fetched_at": "2026-12-04T02:08:57Z",
+    "title_zh": "显示 HN：misa77 – 解压速度比 zstd 快 3 倍，比率更好"
+  },
+  {
+    "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+    "url": "https://github.com/giovantenne/nixorium",
+    "source": "github.com",
+    "date": "2026-12-03",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 127, 49 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50746009",
+    "fetched_at": "2026-12-04T02:08:56Z",
+    "title_zh": "Show HN：Nixorium – NixOS 车队管理，在我学校实验室的日常使用中"
+  },
+  {
+    "title": "Honeypots that hack the hacking agent back",
+    "url": "https://github.com/NebuSec/ArtexPot",
+    "source": "github.com",
+    "date": "2026-12-03",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 36, 10 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50752625",
+    "fetched_at": "2026-12-04T02:08:55Z",
+    "title_zh": "蜜罐可以攻击黑客代理"
+  },
+  {
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "source": "github.com",
+    "date": "2026-12-03",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 411, 145 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50747624",
+    "fetched_at": "2026-12-04T02:08:53Z",
+    "title_zh": "MiniMax-M4，一种开放权重、原生多模态专家混合模型"
+  },
+  {
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "source": "blog.cloudflare.com",
+    "date": "2026-12-03",
+    "repost": true,
+    "summary": "转载 / Curated repost from blog.cloudflare.com. Hacker News score 763, 408 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50744609",
+    "fetched_at": "2026-12-04T02:08:52Z",
+    "title_zh": "Cloudflare 将在 2027 年完全后量子"
+  },
+  {
+    "title": "Laravel for COBOL",
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "source": "github.com",
+    "date": "2026-12-03",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 382, 120 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50748433",
+    "fetched_at": "2026-12-04T02:08:52Z",
+    "title_zh": "Laravel 的 COBOL"
+  },
+  {
+    "title": "Prelude 9B open European model",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "source": "openeurollm.eu",
+    "date": "2026-12-03",
+    "repost": true,
+    "summary": "转载 / Curated repost from openeurollm.eu. Hacker News score 815, 203 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50749376",
+    "fetched_at": "2026-12-04T02:08:52Z",
+    "title_zh": "Prelude 9B 开放欧款"
+  },
+  {
+    "title": "How Far Behind Are Open-Weight Models?",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "source": "sebastianraschka.com",
+    "date": "2026-12-03",
+    "repost": true,
+    "summary": "转载 / Curated repost from sebastianraschka.com. Hacker News score 517, 434 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50748168",
+    "fetched_at": "2026-12-04T02:08:51Z",
+    "title_zh": "开放重量模型落后了多远？"
+  },
+  {
     "title": "Finding faster quantum algorithms with agents and formal verification",
     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
     "source": "deepmind.google",
