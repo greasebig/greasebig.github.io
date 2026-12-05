@@ -1,5 +1,105 @@
 [
   {
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "url": "https://tinybrowser.ericc.ch/",
+    "source": "tinybrowser.ericc.ch",
+    "date": "2026-12-05",
+    "repost": true,
+    "summary": "转载 / Curated repost from tinybrowser.ericc.ch. Hacker News score 111, 45 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50769304",
+    "fetched_at": "2026-12-05T09:20:36Z"
+  },
+  {
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "source": "github.com",
+    "date": "2026-12-05",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 187, 112 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50769342",
+    "fetched_at": "2026-12-05T09:20:34Z"
+  },
+  {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "source": "echo.ls",
+    "date": "2026-12-05",
+    "repost": true,
+    "summary": "转载 / Curated repost from echo.ls. Hacker News score 557, 243 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50768834",
+    "fetched_at": "2026-12-05T09:20:30Z"
+  },
+  {
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "source": "consumerrights.wiki",
+    "date": "2026-12-05",
+    "repost": true,
+    "summary": "转载 / Curated repost from consumerrights.wiki. Hacker News score 94, 15 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50770970",
+    "fetched_at": "2026-12-05T09:20:29Z"
+  },
+  {
+    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "url": "https://github.com/weavon/weavon",
+    "source": "github.com",
+    "date": "2026-12-04",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 286, 134 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50762625",
+    "fetched_at": "2026-12-05T09:20:42Z"
+  },
+  {
+    "title": "An OS with no threads: The Actor Model",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "source": "timdbg.com",
+    "date": "2026-12-04",
+    "repost": true,
+    "summary": "转载 / Curated repost from timdbg.com. Hacker News score 332, 147 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50758542",
+    "fetched_at": "2026-12-05T09:20:41Z"
+  },
+  {
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "source": "noemamag.com",
+    "date": "2026-12-04",
+    "repost": true,
+    "summary": "转载 / Curated repost from noemamag.com. Hacker News score 574, 390 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50757517",
+    "fetched_at": "2026-12-05T09:20:39Z"
+  },
+  {
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "source": "spectrum.ieee.org",
+    "date": "2026-12-04",
+    "repost": true,
+    "summary": "转载 / Curated repost from spectrum.ieee.org. Hacker News score 355, 210 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+    "fetched_at": "2026-12-05T09:20:38Z"
+  },
+  {
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "url": "https://cleanyour.tv",
+    "source": "cleanyour.tv",
+    "date": "2026-12-04",
+    "repost": true,
+    "summary": "转载 / Curated repost from cleanyour.tv. Hacker News score 510, 177 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50762368",
+    "fetched_at": "2026-12-05T09:20:35Z"
+  },
+  {
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "source": "an.dywa.ng",
+    "date": "2026-12-04",
+    "repost": true,
+    "summary": "转载 / Curated repost from an.dywa.ng. Hacker News score 881, 608 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+    "fetched_at": "2026-12-05T09:20:32Z"
+  },
+  {
     "title": "Personal Finance in Claude",
     "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
     "source": "claude.com",
