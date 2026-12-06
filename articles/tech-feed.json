@@ -1,5 +1,82 @@
 [
   {
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "source": "hazyresearch.stanford.edu",
+    "date": "2026-12-06",
+    "repost": true,
+    "summary": "转载 / Curated repost from hazyresearch.stanford.edu. Hacker News score 63, 7 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50780294",
+    "fetched_at": "2026-12-06T09:01:30Z",
+    "title_zh": "Plato's Key——通过旋转和全球规模，让大语言模型（LLM）使用他人的表征"
+  },
+  {
+    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "url": "https://github.com/ActionRetro/nugget-linux",
+    "source": "github.com",
+    "date": "2026-12-06",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 117, 35 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50779630",
+    "fetched_at": "2026-12-06T09:01:28Z",
+    "title_zh": "运行 Linux 7.3 的原装 4 MB Macintosh Plus"
+  },
+  {
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "source": "hatchery.build",
+    "date": "2026-12-06",
+    "repost": true,
+    "summary": "转载 / Curated repost from hatchery.build. Hacker News score 300, 101 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50779419",
+    "fetched_at": "2026-12-06T09:01:22Z",
+    "title_zh": "代理记忆的惨痛教训"
+  },
+  {
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "source": "github.com",
+    "date": "2026-12-06",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 114, 21 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50781297",
+    "fetched_at": "2026-12-06T09:01:18Z",
+    "title_zh": "OpenSSH 新增对复合 ML-DSA 87 / ECDSA p384 的支持"
+  },
+  {
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "source": "mistral.ai",
+    "date": "2026-12-05",
+    "repost": true,
+    "summary": "转载 / Curated repost from mistral.ai. Hacker News score 404, 140 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50774578",
+    "fetched_at": "2026-12-06T09:01:32Z",
+    "title_zh": "Mistral Vibe：用于庞大代码库的编码代理"
+  },
+  {
+    "title": "I gave Claude a $100 drone and some instructions",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "source": "oleksgorpynich.com",
+    "date": "2026-12-05",
+    "repost": true,
+    "summary": "转载 / Curated repost from oleksgorpynich.com. Hacker News score 179, 55 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50778976",
+    "fetched_at": "2026-12-06T09:01:24Z",
+    "title_zh": "我给了Claude一台价值100美元的无人机和一些说明"
+  },
+  {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "source": "anthropic.com",
+    "date": "2026-12-05",
+    "repost": true,
+    "summary": "转载 / Curated repost from anthropic.com. Hacker News score 1088, 731 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50775641",
+    "fetched_at": "2026-12-06T09:01:20Z",
+    "title_zh": "Anthropic和OpenAI关于密码学最新进展的联合声明"
+  },
+  {
     "title": "Tinybrowser: A browser running directly in the browser",
     "url": "https://tinybrowser.ericc.ch/",
     "source": "tinybrowser.ericc.ch",
@@ -38,6 +115,17 @@
     "summary": "转载 / Curated repost from consumerrights.wiki. Hacker News score 94, 15 comments. Click through to read the original article.",
     "discussion_url": "https://news.ycombinator.com/item?id=50770970",
     "fetched_at": "2026-12-05T09:20:29Z"
+  },
+  {
+    "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+    "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+    "source": "youtube.com",
+    "date": "2026-12-04",
+    "repost": true,
+    "summary": "转载 / Curated repost from youtube.com. Hacker News score 37, 9 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50755200",
+    "fetched_at": "2026-12-06T09:01:36Z",
+    "title_zh": "斯坦福大学讲座：唐·克努特博士——克劳德与计算机编程的艺术"
   },
   {
     "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -210,6 +298,17 @@
     "title_zh": "开放重量模型落后了多远？"
   },
   {
+    "title": "Two-Photon Mesoscope",
+    "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+    "source": "github.com",
+    "date": "2026-12-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 54, 7 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50727227",
+    "fetched_at": "2026-12-06T09:01:26Z",
+    "title_zh": "双光子显微镜"
+  },
+  {
     "title": "Finding faster quantum algorithms with agents and formal verification",
     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
     "source": "deepmind.google",
@@ -307,6 +406,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50736464",
     "fetched_at": "2026-12-02T22:54:48Z",
     "title_zh": "后量子 WireGuard、WireGuard v2、持续的人工智能发现等等"
+  },
+  {
+    "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+    "url": "https://github.com/baidu/Unlimited-SVG/",
+    "source": "github.com",
+    "date": "2026-12-01",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 72, 2 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50717499",
+    "fetched_at": "2026-12-06T09:01:34Z",
+    "title_zh": "无限的 SVG 作品：将视觉世界投射到 SVG-Anything 中"
   },
   {
     "title": "Squashfs: Fix a lot of AI issues and AI style issues",
