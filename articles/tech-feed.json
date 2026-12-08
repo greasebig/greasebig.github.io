@@ -1,5 +1,104 @@
 [
   {
+    "title": "Asked coding agents to record the problems while working, they recorded nothing",
+    "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+    "source": "deepsense.ai",
+    "date": "2026-12-08",
+    "repost": true,
+    "summary": "转载 / Curated repost from deepsense.ai. Hacker News score 16, 2 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50805448",
+    "fetched_at": "2026-12-08T11:58:26Z",
+    "title_zh": "要求编码专员在工作中记录问题，但他们什么都没有记录"
+  },
+  {
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "url": "https://mrbruh.com/zoom/",
+    "source": "mrbruh.com",
+    "date": "2026-12-08",
+    "repost": true,
+    "summary": "转载 / Curated repost from mrbruh.com. Hacker News score 234, 38 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50803168",
+    "fetched_at": "2026-12-08T11:58:19Z",
+    "title_zh": "在Zoom的自定义视频编解码器中发现零日RCE漏洞"
+  },
+  {
+    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+    "url": "https://carol-lyh.github.io/Jeveration/",
+    "source": "carol-lyh.github.io",
+    "date": "2026-12-08",
+    "repost": true,
+    "summary": "转载 / Curated repost from carol-lyh.github.io. Hacker News score 64, 10 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50805459",
+    "fetched_at": "2026-12-08T11:58:17Z",
+    "title_zh": "Jeveration：一种冻结的视觉-语言模型 –> 512 像素的图像作为一个决策"
+  },
+  {
+    "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+    "url": "https://getfrostbyte.dev/?via=hn",
+    "source": "getfrostbyte.dev",
+    "date": "2026-12-07",
+    "repost": true,
+    "summary": "转载 / Curated repost from getfrostbyte.dev. Hacker News score 42, 27 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50802246",
+    "fetched_at": "2026-12-08T11:58:39Z",
+    "title_zh": "Show HN：Frostbyte – 适合您和 Claude Code 的轻量级 Linear 替代品"
+  },
+  {
+    "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+    "url": "https://wasmdroid.dev/",
+    "source": "wasmdroid.dev",
+    "date": "2026-12-07",
+    "repost": true,
+    "summary": "转载 / Curated repost from wasmdroid.dev. Hacker News score 327, 69 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50792971",
+    "fetched_at": "2026-12-08T11:58:36Z",
+    "title_zh": "在 Linux 上编译为 WebAssembly（无内核）的浏览器标签页中运行的 Android 17"
+  },
+  {
+    "title": "GitHub needs collective moderation primitives",
+    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "source": "blog.yossarian.net",
+    "date": "2026-12-07",
+    "repost": true,
+    "summary": "转载 / Curated repost from blog.yossarian.net. Hacker News score 213, 122 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50797440",
+    "fetched_at": "2026-12-08T11:58:32Z",
+    "title_zh": "GitHub 需要集体审核原语"
+  },
+  {
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "source": "krebsonsecurity.com",
+    "date": "2026-12-07",
+    "repost": true,
+    "summary": "转载 / Curated repost from krebsonsecurity.com. Hacker News score 200, 78 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50796259",
+    "fetched_at": "2026-12-08T11:58:30Z",
+    "title_zh": "立法者调查身份验证公司的数据安全"
+  },
+  {
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "source": "orca.security",
+    "date": "2026-12-07",
+    "repost": true,
+    "summary": "转载 / Curated repost from orca.security. Hacker News score 293, 101 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50800830",
+    "fetched_at": "2026-12-08T11:58:23Z",
+    "title_zh": "21年历史的Linux内核漏洞可经由精心构造的IPv6数据包绕过防火墙"
+  },
+  {
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "source": "openwall.com",
+    "date": "2026-12-07",
+    "repost": true,
+    "summary": "转载 / Curated repost from openwall.com. Hacker News score 650, 152 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50800677",
+    "fetched_at": "2026-12-08T11:58:15Z",
+    "title_zh": "自4.11版起，无权限用户可以在Linux内核上劫持TCP端口"
+  },
+  {
     "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
     "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
     "source": "vitalik.eth.limo",
@@ -307,6 +406,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50754860",
     "fetched_at": "2026-12-04T02:08:51Z",
     "title_zh": "我放弃大型科技公司而转向人工智能——末日论者和炒作者都错了"
+  },
+  {
+    "title": "Xbox partners CLI",
+    "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+    "source": "github.com",
+    "date": "2026-12-03",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 189, 88 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50744488",
+    "fetched_at": "2026-12-08T11:58:34Z",
+    "title_zh": "Xbox 合作伙伴 CLI"
   },
   {
     "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
