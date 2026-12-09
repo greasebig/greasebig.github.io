@@ -1,5 +1,104 @@
 [
   {
+    "title": "Building a networking switch ASIC chip",
+    "url": "https://essenceia.github.io/projects/expresso/",
+    "source": "essenceia.github.io",
+    "date": "2026-12-09",
+    "repost": true,
+    "summary": "转载 / Curated repost from essenceia.github.io. Hacker News score 99, 10 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50818230",
+    "fetched_at": "2026-12-09T13:01:19Z",
+    "title_zh": "打造网络交换机 ASIC 芯片"
+  },
+  {
+    "title": "The Intel 8087 chip: logarithm algorithms",
+    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+    "source": "righto.com",
+    "date": "2026-12-09",
+    "repost": true,
+    "summary": "转载 / Curated repost from righto.com. Hacker News score 89, 20 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50819142",
+    "fetched_at": "2026-12-09T13:01:13Z",
+    "title_zh": "英特尔 8087 芯片：对数算法"
+  },
+  {
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal",
+    "source": "github.com",
+    "date": "2026-12-09",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 452, 127 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50818064",
+    "fetched_at": "2026-12-09T13:01:10Z",
+    "title_zh": "Anneal – 用于 Lean 4 中 Rust 程序的正式验证"
+  },
+  {
+    "title": "Copilot Fusion",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "source": "blog.github.com",
+    "date": "2026-12-08",
+    "repost": true,
+    "summary": "转载 / Curated repost from blog.github.com. Hacker News score 207, 124 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50811663",
+    "fetched_at": "2026-12-09T13:01:29Z",
+    "title_zh": "Copilot Fusion"
+  },
+  {
+    "title": "Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "source": "discuss.hashicorp.com",
+    "date": "2026-12-08",
+    "repost": true,
+    "summary": "转载 / Curated repost from discuss.hashicorp.com. Hacker News score 790, 337 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50807594",
+    "fetched_at": "2026-12-09T13:01:27Z",
+    "title_zh": "有关HashiCorp CI系统的安全更新"
+  },
+  {
+    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "source": "developers.cloudflare.com",
+    "date": "2026-12-08",
+    "repost": true,
+    "summary": "转载 / Curated repost from developers.cloudflare.com. Hacker News score 213, 65 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50814250",
+    "fetched_at": "2026-12-09T13:01:24Z",
+    "title_zh": "Cloudflare CLI (cf) 1.0 现已正式发布"
+  },
+  {
+    "title": "Local LLM development is here?",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "source": "blog.klabbet.com",
+    "date": "2026-12-08",
+    "repost": true,
+    "summary": "转载 / Curated repost from blog.klabbet.com. Hacker News score 408, 360 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50806994",
+    "fetched_at": "2026-12-09T13:01:21Z",
+    "title_zh": "本地LLM开发已经到来？"
+  },
+  {
+    "title": "State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "source": "openrouter.ai",
+    "date": "2026-12-08",
+    "repost": true,
+    "summary": "转载 / Curated repost from openrouter.ai. Hacker News score 510, 169 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50810899",
+    "fetched_at": "2026-12-09T13:01:17Z",
+    "title_zh": "2026 年人工智能发展现状"
+  },
+  {
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "source": "web.eecs.umich.edu",
+    "date": "2026-12-08",
+    "repost": true,
+    "summary": "转载 / Curated repost from web.eecs.umich.edu. Hacker News score 393, 158 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50813672",
+    "fetched_at": "2026-12-09T13:01:15Z",
+    "title_zh": "发自肺腑的呐喊：限制将 LLM 用于密码学研究是不对的"
+  },
+  {
     "title": "Asked coding agents to record the problems while working, they recorded nothing",
     "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
     "source": "deepsense.ai",
@@ -240,6 +339,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50781297",
     "fetched_at": "2026-12-06T09:01:18Z",
     "title_zh": "OpenSSH 新增对复合 ML-DSA 87 / ECDSA p384 的支持"
+  },
+  {
+    "title": "Windows Subsystem for macOS",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "source": "github.com",
+    "date": "2026-12-05",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 128, 72 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50778583",
+    "fetched_at": "2026-12-09T13:01:31Z",
+    "title_zh": "适用于 macOS 的 Windows 子系统"
   },
   {
     "title": "Mistral Vibe: The coding agent for chonky codebases",
