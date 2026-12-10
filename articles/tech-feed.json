@@ -1,5 +1,93 @@
 [
   {
+    "title": "Run iOS 27 as an App on Android",
+    "url": "https://github.com/tiann/iDroid",
+    "source": "github.com",
+    "date": "2026-12-10",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 406, 140 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50833569",
+    "fetched_at": "2026-12-10T15:31:58Z",
+    "title_zh": "在 Android 上将 iOS 27 作为应用程序运行"
+  },
+  {
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "source": "deepmind.google",
+    "date": "2026-12-10",
+    "repost": true,
+    "summary": "转载 / Curated repost from deepmind.google. Hacker News score 64, 8 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50838361",
+    "fetched_at": "2026-12-10T15:31:57Z",
+    "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图"
+  },
+  {
+    "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+    "url": "https://whyileftgoogle.ai/",
+    "source": "whyileftgoogle.ai",
+    "date": "2026-12-10",
+    "repost": true,
+    "summary": "转载 / Curated repost from whyileftgoogle.ai. Hacker News score 34, 25 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50839045",
+    "fetched_at": "2026-12-10T15:31:57Z",
+    "title_zh": "谷歌翻译工程师辞职抗议人工智能递归自我改进"
+  },
+  {
+    "title": "Programming Vehicles in Games",
+    "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+    "source": "wassimulator.com",
+    "date": "2026-12-10",
+    "repost": true,
+    "summary": "转载 / Curated repost from wassimulator.com. Hacker News score 78, 18 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50837498",
+    "fetched_at": "2026-12-10T15:31:57Z",
+    "title_zh": "在游戏中对车辆进行编程"
+  },
+  {
+    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+    "source": "hyperknot.com",
+    "date": "2026-12-10",
+    "repost": true,
+    "summary": "转载 / Curated repost from hyperknot.com. Hacker News score 1479, 319 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50837118",
+    "fetched_at": "2026-12-10T15:31:56Z",
+    "title_zh": "GitHub 赞助商对 1,000 美元的捐款收取了 1,000 美元的费用"
+  },
+  {
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "source": "github.com",
+    "date": "2026-12-10",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 228, 41 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50837516",
+    "fetched_at": "2026-12-10T15:31:56Z",
+    "title_zh": "Qwen-SVG"
+  },
+  {
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "source": "blog.cloudflare.com",
+    "date": "2026-12-10",
+    "repost": true,
+    "summary": "转载 / Curated repost from blog.cloudflare.com. Hacker News score 632, 373 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50836021",
+    "fetched_at": "2026-12-10T15:31:56Z",
+    "title_zh": "Cloudflare 从比利时强制撤回 1.1.1.1"
+  },
+  {
+    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+    "url": "https://olo-desktop.com/",
+    "source": "olo-desktop.com",
+    "date": "2026-12-09",
+    "repost": true,
+    "summary": "转载 / Curated repost from olo-desktop.com. Hacker News score 510, 253 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50829167",
+    "fetched_at": "2026-12-10T15:32:01Z",
+    "title_zh": "Olo – 秉承 BeOS 精神的 Linux 整体桌面"
+  },
+  {
     "title": "Building a networking switch ASIC chip",
     "url": "https://essenceia.github.io/projects/expresso/",
     "source": "essenceia.github.io",
@@ -31,6 +119,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50818064",
     "fetched_at": "2026-12-09T13:01:10Z",
     "title_zh": "Anneal – 用于 Lean 4 中 Rust 程序的正式验证"
+  },
+  {
+    "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+    "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+    "source": "blog.bosscher.ch",
+    "date": "2026-12-08",
+    "repost": true,
+    "summary": "转载 / Curated repost from blog.bosscher.ch. Hacker News score 255, 80 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50807851",
+    "fetched_at": "2026-12-10T15:32:00Z",
+    "title_zh": "度过 RAM 末日：Linux 上的 swap、zram 和 zswap"
   },
   {
     "title": "Copilot Fusion",
@@ -130,6 +229,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50805459",
     "fetched_at": "2026-12-08T11:58:17Z",
     "title_zh": "Jeveration：一种冻结的视觉-语言模型 –> 512 像素的图像作为一个决策"
+  },
+  {
+    "title": "C# NATS: C# AI and distributed computing",
+    "url": "https://github.com/nats-io/nats.net",
+    "source": "github.com",
+    "date": "2026-12-07",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 15, 3 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50797314",
+    "fetched_at": "2026-12-10T15:31:59Z",
+    "title_zh": "C# NATS：C# AI 和分布式计算"
   },
   {
     "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
