@@ -1,5 +1,104 @@
 [
   {
+    "title": "How to Make Real Pixel Art Games with AI",
+    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+    "source": "mopan.ai",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from mopan.ai. Hacker News score 230, 139 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50849320",
+    "fetched_at": "2026-12-11T16:40:49Z",
+    "title_zh": "如何使用人工智能制作真正的像素艺术游戏"
+  },
+  {
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "source": "twitter.com",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from twitter.com. Hacker News score 866, 439 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50847856",
+    "fetched_at": "2026-12-11T16:40:48Z",
+    "title_zh": "美国政府和前沿人工智能实验室密谋消灭开放权重人工智能模型？"
+  },
+  {
+    "title": "Pretraining data can play a large role in misalignment",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "source": "alignment.anthropic.com",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from alignment.anthropic.com. Hacker News score 227, 168 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50847451",
+    "fetched_at": "2026-12-11T16:40:47Z",
+    "title_zh": "预训练数据在错位中发挥着重要作用"
+  },
+  {
+    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+    "source": "twitter.com",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from twitter.com. Hacker News score 426, 238 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50847550",
+    "fetched_at": "2026-12-11T16:40:44Z",
+    "title_zh": "克劳德试图用一种虚构的语言来隐藏自己的想法。语言学家解码它"
+  },
+  {
+    "title": "OpenFace – a permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "source": "openface.co",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from openface.co. Hacker News score 369, 88 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50850418",
+    "fetched_at": "2026-12-11T16:40:43Z",
+    "title_zh": "OpenFace——开源人工智能模型的永久档案"
+  },
+  {
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "source": "trustmebrocertificateauthority.com",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from trustmebrocertificateauthority.com. Hacker News score 871, 152 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50848787",
+    "fetched_at": "2026-12-11T16:40:43Z",
+    "title_zh": "你的儿子是开源人工智能黑客吗？"
+  },
+  {
+    "title": "Show HN: Danish public transport isochrones computed in the browser",
+    "url": "https://www.isochrone.dk/",
+    "source": "isochrone.dk",
+    "date": "2026-12-10",
+    "repost": true,
+    "summary": "转载 / Curated repost from isochrone.dk. Hacker News score 27, 5 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50839235",
+    "fetched_at": "2026-12-11T16:40:46Z",
+    "title_zh": "显示 HN：在浏览器中计算的丹麦公共交通等时线"
+  },
+  {
+    "title": "Behind the Curtain: Unsafe AI Houses",
+    "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+    "source": "axios.com",
+    "date": "2026-12-10",
+    "repost": true,
+    "summary": "转载 / Curated repost from axios.com. Hacker News score 26, 22 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50842713",
+    "fetched_at": "2026-12-11T16:40:46Z",
+    "title_zh": "幕后：不安全的人工智能之家"
+  },
+  {
+    "title": "IPLisp: A Lisp 1.5 written in IPL-V",
+    "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
+    "source": "github.com",
+    "date": "2026-12-10",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 21, 5 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50841857",
+    "fetched_at": "2026-12-11T16:40:45Z",
+    "title_zh": "IPLisp：用 IPL-V 编写的 Lisp 1.5"
+  },
+  {
     "title": "Run iOS 27 as an App on Android",
     "url": "https://github.com/tiann/iDroid",
     "source": "github.com",
@@ -75,6 +174,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50836021",
     "fetched_at": "2026-12-10T15:31:56Z",
     "title_zh": "Cloudflare 从比利时强制撤回 1.1.1.1"
+  },
+  {
+    "title": "Tensordyne is making AI more efficient using logarithms",
+    "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+    "source": "zach.be",
+    "date": "2026-12-09",
+    "repost": true,
+    "summary": "转载 / Curated repost from zach.be. Hacker News score 46, 7 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50819034",
+    "fetched_at": "2026-12-11T16:40:47Z",
+    "title_zh": "Tensordyne 使用对数提高 AI 效率"
   },
   {
     "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
