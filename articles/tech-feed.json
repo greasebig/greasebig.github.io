@@ -1,5 +1,115 @@
 [
   {
+    "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+    "url": "https://github.com/Azzurriii/egron",
+    "source": "github.com",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 14, 5 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50865651",
+    "fetched_at": "2026-12-12T15:43:43Z",
+    "title_zh": "Show HN：Egron，一款秉承 Little Snitch 精神的开源 macOS 防火墙"
+  },
+  {
+    "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+    "url": "https://github.com/dadanobel/ptolemy",
+    "source": "github.com",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 5, 2 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50866006",
+    "fetched_at": "2026-12-12T15:43:43Z",
+    "title_zh": "Ptolemy – 适用于 Apple Silicon 的 3D 加速 Mac OS 9 和 X 模拟器"
+  },
+  {
+    "title": "Show HN: Building a Peer to Peer \"Internet\"",
+    "url": "https://github.com/plainprince/pwb",
+    "source": "github.com",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 83, 44 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50864434",
+    "fetched_at": "2026-12-12T15:43:42Z",
+    "title_zh": "Show HN：构建点对点“互联网”"
+  },
+  {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "source": "danshapiro.com",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from danshapiro.com. Hacker News score 419, 126 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50863065",
+    "fetched_at": "2026-12-12T15:43:41Z",
+    "title_zh": "搜索走私：人工智能通过研究来证明其观点"
+  },
+  {
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "source": "artificialanalysis.ai",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from artificialanalysis.ai. Hacker News score 466, 212 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50859326",
+    "fetched_at": "2026-12-12T15:43:46Z",
+    "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍"
+  },
+  {
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "source": "arxiv.org",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from arxiv.org. Hacker News score 215, 41 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50855968",
+    "fetched_at": "2026-12-12T15:43:46Z",
+    "title_zh": "大规模进化策略：法学硕士微调超越强化学习"
+  },
+  {
+    "title": "What's new in TensorFlow 2.22",
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "source": "developers.googleblog.com",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from developers.googleblog.com. Hacker News score 160, 40 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50860741",
+    "fetched_at": "2026-12-12T15:43:45Z",
+    "title_zh": "TensorFlow 2.22 中的新增功能"
+  },
+  {
+    "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+    "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+    "source": "nyanpasu64.gitlab.io",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from nyanpasu64.gitlab.io. Hacker News score 13, 1 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50854813",
+    "fetched_at": "2026-12-12T15:43:45Z",
+    "title_zh": "Linux 上的 Off-CPU 延迟分析是一个未解决的问题（根据选择）"
+  },
+  {
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "source": "github.com",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 355, 91 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50860580",
+    "fetched_at": "2026-12-12T15:43:43Z",
+    "title_zh": "大都会 v5.0"
+  },
+  {
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "source": "openai.com",
+    "date": "2026-12-11",
+    "repost": true,
+    "summary": "转载 / Curated repost from openai.com. Hacker News score 1598, 884 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50857431",
+    "fetched_at": "2026-12-12T15:43:42Z",
+    "title_zh": "GPT-6.3 阿斯特拉"
+  },
+  {
     "title": "How to Make Real Pixel Art Games with AI",
     "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
     "source": "mopan.ai",
