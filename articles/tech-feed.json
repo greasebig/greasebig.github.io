@@ -1,5 +1,115 @@
 [
   {
+    "title": "AI capabilities in theoretical physics outpace attempts to measure them",
+    "url": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them",
+    "source": "physicstoday.aip.org",
+    "date": "2026-12-13",
+    "repost": true,
+    "summary": "转载 / Curated repost from physicstoday.aip.org. Hacker News score 4, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50876436",
+    "fetched_at": "2026-12-13T14:38:03Z",
+    "title_zh": "人工智能在理论物理学方面的能力超过了对其进行测量的尝试"
+  },
+  {
+    "title": "RScode: A VSCode Clone in Rust",
+    "url": "https://github.com/rokartur/rscode",
+    "source": "github.com",
+    "date": "2026-12-13",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 127, 88 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50872936",
+    "fetched_at": "2026-12-13T14:37:52Z",
+    "title_zh": "RScode：用Rust编写的VSCode克隆版"
+  },
+  {
+    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "source": "github.com",
+    "date": "2026-12-13",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 140, 21 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50872883",
+    "fetched_at": "2026-12-13T14:37:50Z",
+    "title_zh": "通过电磁故障注入提取智能家居设备固件"
+  },
+  {
+    "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+    "source": "github.com",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 66, 23 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50870425",
+    "fetched_at": "2026-12-13T14:38:08Z",
+    "title_zh": "奇数ζ函数值的代数独立性 [pdf]"
+  },
+  {
+    "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+    "url": "https://github.com/tuct/alpstuga-esphome",
+    "source": "github.com",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 111, 45 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50868134",
+    "fetched_at": "2026-12-13T14:38:06Z",
+    "title_zh": "Show HN：通过向传感器的I²C总线写入数据来修复宜家的锁定空气监测器"
+  },
+  {
+    "title": "BMDS – Bare Metal Do Stuff",
+    "url": "https://github.com/jthwho/bmds",
+    "source": "github.com",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 110, 24 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50870327",
+    "fetched_at": "2026-12-13T14:38:01Z",
+    "title_zh": "BMDS – 裸机操作"
+  },
+  {
+    "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+    "url": "https://github.com/Pauli1Go/a12z-linux",
+    "source": "github.com",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 132, 33 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50869295",
+    "fetched_at": "2026-12-13T14:37:59Z",
+    "title_zh": "2020 款配备 A12Z SoC 的 iPad Pro 上的 Debian Linux"
+  },
+  {
+    "title": "Critical security update in Home Assistant 2026.12.2",
+    "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+    "source": "home-assistant.io",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from home-assistant.io. Hacker News score 253, 164 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50867211",
+    "fetched_at": "2026-12-13T14:37:57Z",
+    "title_zh": "Home Assistant 2026.12.2 的关键安全更新"
+  },
+  {
+    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+    "url": "https://github.com/McFredward/TableTop-Beamer",
+    "source": "github.com",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 358, 72 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50867196",
+    "fetched_at": "2026-12-13T14:37:54Z",
+    "title_zh": "TableTop-Beamer：用于桌面棋盘游戏的氛围投影映射"
+  },
+  {
+    "title": "The abc conjecture [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "source": "github.com",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 582, 543 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50867875",
+    "fetched_at": "2026-12-13T14:37:48Z",
+    "title_zh": "abc猜想 [pdf]"
+  },
+  {
     "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
     "url": "https://github.com/Azzurriii/egron",
     "source": "github.com",
