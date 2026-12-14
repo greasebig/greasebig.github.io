@@ -1,5 +1,115 @@
 [
   {
+    "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+    "url": "https://github.com/gnawbit/tabretake",
+    "source": "github.com",
+    "date": "2026-12-14",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 9, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50890206",
+    "fetched_at": "2026-12-14T15:56:00Z",
+    "title_zh": "Show HN：TabRetake – 使用Playwright和FFmpeg从JSON重新录制应用演示"
+  },
+  {
+    "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+    "url": "https://www.mjanssen.nl/devbeacon/",
+    "source": "mjanssen.nl",
+    "date": "2026-12-14",
+    "repost": true,
+    "summary": "转载 / Curated repost from mjanssen.nl. Hacker News score 5, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50891117",
+    "fetched_at": "2026-12-14T15:55:57Z",
+    "title_zh": "Show HN：DevBeacon – 从Mac刘海屏中查看哪些AI编码代理需要您"
+  },
+  {
+    "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+    "url": "https://bbodi.github.io/pomarlang/",
+    "source": "bbodi.github.io",
+    "date": "2026-12-14",
+    "repost": true,
+    "summary": "转载 / Curated repost from bbodi.github.io. Hacker News score 8, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50891170",
+    "fetched_at": "2026-12-14T15:55:55Z",
+    "title_zh": "Show HN：Pomar – 小型、快速编译的系统编程语言"
+  },
+  {
+    "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+    "url": "https://github.com/rafaelfranca/rails-formal",
+    "source": "github.com",
+    "date": "2026-12-14",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 12, 5 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50890071",
+    "fetched_at": "2026-12-14T15:55:53Z",
+    "title_zh": "Rails-formal：Ruby on Rails中并发设计的TLA+模型"
+  },
+  {
+    "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+    "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+    "source": "designboom.com",
+    "date": "2026-12-14",
+    "repost": true,
+    "summary": "转载 / Curated repost from designboom.com. Hacker News score 42, 33 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888828",
+    "fetched_at": "2026-12-14T15:55:50Z",
+    "title_zh": "Radio ga ga 用模拟刻度盘和电子墨水显示屏取代屏幕，用于 AI 音频"
+  },
+  {
+    "title": "Force People to Form Models",
+    "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+    "source": "bugsingrass.substack.com",
+    "date": "2026-12-14",
+    "repost": true,
+    "summary": "转载 / Curated repost from bugsingrass.substack.com. Hacker News score 9, 1 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50890881",
+    "fetched_at": "2026-12-14T15:55:48Z",
+    "title_zh": "迫使人们形成模型"
+  },
+  {
+    "title": "GPUI Kit 1.0",
+    "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+    "source": "github.com",
+    "date": "2026-12-14",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 25, 4 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50890140",
+    "fetched_at": "2026-12-14T15:55:46Z",
+    "title_zh": "GPUI 套件 1.0"
+  },
+  {
+    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+    "url": "https://agentjam.com",
+    "source": "agentjam.com",
+    "date": "2026-12-14",
+    "repost": true,
+    "summary": "转载 / Curated repost from agentjam.com. Hacker News score 3, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50891739",
+    "fetched_at": "2026-12-14T15:55:44Z",
+    "title_zh": "HN发布：AgentJam（YC W25）——让您的代理与网络上的任何代理交谈"
+  },
+  {
+    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+    "source": "github.com",
+    "date": "2026-12-14",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 259, 122 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888073",
+    "fetched_at": "2026-12-14T15:55:41Z",
+    "title_zh": "Google Antigravity CLI：对于 25 MB 的后台任务日志，在约 3.5 小时内写入 287 GB"
+  },
+  {
+    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+    "source": "tadhglewis.dev",
+    "date": "2026-12-14",
+    "repost": true,
+    "summary": "转载 / Curated repost from tadhglewis.dev. Hacker News score 1004, 147 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50888574",
+    "fetched_at": "2026-12-14T15:55:39Z",
+    "title_zh": "GitHub Sponsors 仍未向开源开发者支付数千美元"
+  },
+  {
     "title": "AI capabilities in theoretical physics outpace attempts to measure them",
     "url": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them",
     "source": "physicstoday.aip.org",
