@@ -1,5 +1,104 @@
 [
   {
+    "title": "Perplexity: The Browser in the Agent API",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "source": "perplexity.ai",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from perplexity.ai. Hacker News score 74, 45 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50905922",
+    "fetched_at": "2026-12-15T20:31:00Z",
+    "title_zh": "Perplexity：Agent API 中的浏览器"
+  },
+  {
+    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source": "help.openai.com",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from help.openai.com. Hacker News score 105, 72 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50906936",
+    "fetched_at": "2026-12-15T20:30:58Z",
+    "title_zh": "ChatGPT：聊天、工作和Codex现共享使用限制"
+  },
+  {
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "url": "https://arxiv.org/abs/2612.19018",
+    "source": "arxiv.org",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from arxiv.org. Hacker News score 35, 3 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50906326",
+    "fetched_at": "2026-12-15T20:30:55Z",
+    "title_zh": "HarnessKG：用于大语言模型（LLM）上下文工程的演化超图记忆"
+  },
+  {
+    "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "source": "raw.githubusercontent.com",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from raw.githubusercontent.com. Hacker News score 61, 21 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50905945",
+    "fetched_at": "2026-12-15T20:30:53Z",
+    "title_zh": "OpenAI 解决了比尔猜想 [pdf]"
+  },
+  {
+    "title": "ZRuby: A Ruby Implementation in Zig",
+    "url": "https://github.com/tenderlove/zruby",
+    "source": "github.com",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 133, 24 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50906148",
+    "fetched_at": "2026-12-15T20:30:48Z",
+    "title_zh": "ZRuby：一种基于 Zig 的 Ruby 实现"
+  },
+  {
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "source": "go.dev",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from go.dev. Hacker News score 195, 42 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50905666",
+    "fetched_at": "2026-12-15T20:30:46Z",
+    "title_zh": "在 LLM 时代为 Go 做出贡献"
+  },
+  {
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "source": "jo3-l.dev",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from jo3-l.dev. Hacker News score 110, 48 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50906767",
+    "fetched_at": "2026-12-15T20:30:43Z",
+    "title_zh": "Anthropic 和 OpenAI 的 SDK 将我的 Go 二进制文件大小增加了 75 MB"
+  },
+  {
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "source": "github.com",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 91, 24 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50907779",
+    "fetched_at": "2026-12-15T20:30:41Z",
+    "title_zh": "Fibmalloc，速度最快的新型通用内存分配器"
+  },
+  {
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "source": "github.com",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 1195, 559 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50906571",
+    "fetched_at": "2026-12-15T20:30:39Z",
+    "title_zh": "在未收到苹果公司回复后，研究人员发布了iOS零日漏洞"
+  },
+  {
     "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
     "url": "https://github.com/gnawbit/tabretake",
     "source": "github.com",
@@ -141,6 +240,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50872883",
     "fetched_at": "2026-12-13T14:37:50Z",
     "title_zh": "通过电磁故障注入提取智能家居设备固件"
+  },
+  {
+    "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+    "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+    "source": "argmin.net",
+    "date": "2026-12-12",
+    "repost": true,
+    "summary": "转载 / Curated repost from argmin.net. Hacker News score 14, 1 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50865383",
+    "fetched_at": "2026-12-15T20:30:51Z",
+    "title_zh": "五位拳击巫师快速跳跃（开源人工智能写作检测）"
   },
   {
     "title": "Algebraic Independence of Odd Zeta Values [pdf]",
