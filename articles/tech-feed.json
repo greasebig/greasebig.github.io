@@ -1,5 +1,115 @@
 [
   {
+    "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+    "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+    "source": "twitter.com",
+    "date": "2026-12-16",
+    "repost": true,
+    "summary": "转载 / Curated repost from twitter.com. Hacker News score 57, 23 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50916885",
+    "fetched_at": "2026-12-16T12:37:08Z",
+    "title_zh": "新的 DeepSeek Flash 在人工分析编码代理指数上上涨 12 点"
+  },
+  {
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "source": "github.com",
+    "date": "2026-12-16",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 142, 44 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50914594",
+    "fetched_at": "2026-12-16T12:37:06Z",
+    "title_zh": "L[1/2] 时间内的椭圆曲线离散对数"
+  },
+  {
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "source": "youtube.com",
+    "date": "2026-12-16",
+    "repost": true,
+    "summary": "转载 / Curated repost from youtube.com. Hacker News score 775, 211 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50912948",
+    "fetched_at": "2026-12-16T12:37:05Z",
+    "title_zh": "Rtings 发现电视固件提及其名称，用于在测试过程中作弊 [视频]"
+  },
+  {
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "source": "krebsonsecurity.com",
+    "date": "2026-12-16",
+    "repost": true,
+    "summary": "转载 / Curated repost from krebsonsecurity.com. Hacker News score 276, 191 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50914441",
+    "fetched_at": "2026-12-16T12:37:05Z",
+    "title_zh": "人工智能攻击工具正在对科技债务发出追加保证金通知"
+  },
+  {
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "source": "radaibench.org",
+    "date": "2026-12-16",
+    "repost": true,
+    "summary": "转载 / Curated repost from radaibench.org. Hacker News score 224, 129 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50917761",
+    "fetched_at": "2026-12-16T12:37:04Z",
+    "title_zh": "“停止培训放射科医生”10 年后，AI 未能完成 81-93% 的完整 CT 报告"
+  },
+  {
+    "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+    "url": "https://cloud-lab-lovis.vercel.app",
+    "source": "cloud-lab-lovis.vercel.app",
+    "date": "2026-12-16",
+    "repost": true,
+    "summary": "转载 / Curated repost from cloud-lab-lovis.vercel.app. Hacker News score 106, 13 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50917360",
+    "fetched_at": "2026-12-16T12:37:04Z",
+    "title_zh": "WebGL 2 中的体积云，在浏览器中实时渲染"
+  },
+  {
+    "title": "AI was cheap until we couldn't work without it",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "source": "thepricer.org",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from thepricer.org. Hacker News score 291, 327 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50911359",
+    "fetched_at": "2026-12-16T12:37:07Z",
+    "title_zh": "人工智能很便宜，直到我们没有它就无法工作"
+  },
+  {
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "source": "go.dev",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from go.dev. Hacker News score 457, 164 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50905666",
+    "fetched_at": "2026-12-16T12:37:07Z",
+    "title_zh": "LLM 时代的 Go 贡献"
+  },
+  {
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "url": "https://www.health100.com/phr_privacy_policy",
+    "source": "health100.com",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from health100.com. Hacker News score 376, 107 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50910525",
+    "fetched_at": "2026-12-16T12:37:06Z",
+    "title_zh": "隐私和安全声明：Health100 个人健康记录隐私政策"
+  },
+  {
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "source": "github.com",
+    "date": "2026-12-15",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 2286, 1144 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50906571",
+    "fetched_at": "2026-12-16T12:37:05Z",
+    "title_zh": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞"
+  },
+  {
     "title": "Perplexity: The Browser in the Agent API",
     "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
     "source": "perplexity.ai",
@@ -55,17 +165,6 @@
     "title_zh": "ZRuby：一种基于 Zig 的 Ruby 实现"
   },
   {
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "source": "go.dev",
-    "date": "2026-12-15",
-    "repost": true,
-    "summary": "转载 / Curated repost from go.dev. Hacker News score 195, 42 comments. Click through to read the original article.",
-    "discussion_url": "https://news.ycombinator.com/item?id=50905666",
-    "fetched_at": "2026-12-15T20:30:46Z",
-    "title_zh": "在 LLM 时代为 Go 做出贡献"
-  },
-  {
     "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
     "url": "https://jo3-l.dev/posts/chonky-sdk/",
     "source": "jo3-l.dev",
@@ -86,17 +185,6 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50907779",
     "fetched_at": "2026-12-15T20:30:41Z",
     "title_zh": "Fibmalloc，速度最快的新型通用内存分配器"
-  },
-  {
-    "title": "Researcher releases iOS zero-day after no response from Apple",
-    "url": "https://github.com/lostfnm/hotd0g",
-    "source": "github.com",
-    "date": "2026-12-15",
-    "repost": true,
-    "summary": "转载 / Curated repost from github.com. Hacker News score 1195, 559 comments. Click through to read the original article.",
-    "discussion_url": "https://news.ycombinator.com/item?id=50906571",
-    "fetched_at": "2026-12-15T20:30:39Z",
-    "title_zh": "在未收到苹果公司回复后，研究人员发布了iOS零日漏洞"
   },
   {
     "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
