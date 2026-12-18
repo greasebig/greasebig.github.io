@@ -1,5 +1,115 @@
 [
   {
+    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+    "url": "https://www.gr.inc/releases/relic",
+    "source": "gr.inc",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from gr.inc. Hacker News score 18, 7 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50946994",
+    "fetched_at": "2026-12-18T06:51:58Z",
+    "title_zh": "Relic-Y2K 是一个新模型，其知识截止日期为 1999 年 12 月 31 日"
+  },
+  {
+    "title": "GCC, Clang and Rust string sorting is quadratically slow",
+    "url": "https://github.com/tczajka/slow-sort",
+    "source": "github.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 35, 10 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50946046",
+    "fetched_at": "2026-12-18T06:51:57Z",
+    "title_zh": "GCC、Clang 和 Rust 字符串排序速度呈二次方慢"
+  },
+  {
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "url": "https://arxiv.org/abs/2612.26424",
+    "source": "arxiv.org",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from arxiv.org. Hacker News score 54, 14 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50946331",
+    "fetched_at": "2026-12-18T06:51:56Z",
+    "title_zh": "在机器代码级别正式验证信号的安全性"
+  },
+  {
+    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "source": "github.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 9, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50947421",
+    "fetched_at": "2026-12-18T06:51:56Z",
+    "title_zh": "NoModem – 5 美元 ESP32-S3 上的 LTE：无调制解调器芯片，无 SIM 卡"
+  },
+  {
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "url": "https://github.com/web-casa/divemakeup",
+    "source": "github.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 33, 12 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50947359",
+    "fetched_at": "2026-12-18T06:51:55Z",
+    "title_zh": "OpenAI Skydive 的开源约 30 MB Go 替代方案"
+  },
+  {
+    "title": "USB Lidar",
+    "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+    "source": "github.com",
+    "date": "2026-12-17",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 215, 51 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50937027",
+    "fetched_at": "2026-12-18T06:52:00Z",
+    "title_zh": "USB激光雷达"
+  },
+  {
+    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "url": "https://github.com/FedNazar/KittenRed",
+    "source": "github.com",
+    "date": "2026-12-17",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 66, 18 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50944081",
+    "fetched_at": "2026-12-18T06:51:59Z",
+    "title_zh": "显示 HN：Kitten Red – 压缩比接近 zlib -9，类似 LZ4 的解码速度"
+  },
+  {
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "source": "github.com",
+    "date": "2026-12-17",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 237, 101 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50936130",
+    "fetched_at": "2026-12-18T06:51:59Z",
+    "title_zh": "CVE-2026-128988：PHP shell 转义绕过旧字符集 – 命令注入"
+  },
+  {
+    "title": "Google Search now forcing login after 30 results",
+    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "source": "seroundtable.com",
+    "date": "2026-12-17",
+    "repost": true,
+    "summary": "转载 / Curated repost from seroundtable.com. Hacker News score 457, 257 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50928360",
+    "fetched_at": "2026-12-18T06:51:58Z",
+    "title_zh": "Google 搜索现在强制在 30 个结果后登录"
+  },
+  {
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "source": "anthropic.com",
+    "date": "2026-12-17",
+    "repost": true,
+    "summary": "转载 / Curated repost from anthropic.com. Hacker News score 560, 329 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50938868",
+    "fetched_at": "2026-12-18T06:51:57Z",
+    "title_zh": "克劳德猜想"
+  },
+  {
     "title": "Linux privilege escalation on every kernel from v4.20",
     "url": "https://seclists.org/oss-sec/2026/q4/1214",
     "source": "seclists.org",
