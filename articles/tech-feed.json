@@ -1,5 +1,104 @@
 [
   {
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "anthropic.com",
+    "date": "2026-12-19",
+    "repost": true,
+    "summary": "转载 / Curated repost from anthropic.com. Hacker News score 359, 327 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50960304",
+    "fetched_at": "2026-12-19T06:35:08Z",
+    "title_zh": "扩大对人工智能研究的保障"
+  },
+  {
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "source": "weirdware.io",
+    "date": "2026-12-19",
+    "repost": true,
+    "summary": "转载 / Curated repost from weirdware.io. Hacker News score 151, 86 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50960211",
+    "fetched_at": "2026-12-19T06:35:08Z",
+    "title_zh": "《赛博朋克 2077》可在 M5 Max MacBook 上的 Linux 上以 70 fps 的速度运行"
+  },
+  {
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "source": "openai.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from openai.com. Hacker News score 425, 195 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50953208",
+    "fetched_at": "2026-12-19T06:35:10Z",
+    "title_zh": "带全双工视频的 GPT‑Live‑1.2"
+  },
+  {
+    "title": "Anthropic's Rattle Language",
+    "url": "https://github.com/anthropics/rattle",
+    "source": "github.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 628, 372 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50953345",
+    "fetched_at": "2026-12-19T06:35:10Z",
+    "title_zh": "人类的拨浪鼓语言"
+  },
+  {
+    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "source": "developers.googleblog.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from developers.googleblog.com. Hacker News score 197, 40 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50952346",
+    "fetched_at": "2026-12-19T06:35:10Z",
+    "title_zh": "使用新的 LiteRT 加速器在桌面上更快地运行 Gemma 4"
+  },
+  {
+    "title": "The Future of Libjpeg-Turbo",
+    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+    "source": "github.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 279, 119 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50951802",
+    "fetched_at": "2026-12-19T06:35:10Z",
+    "title_zh": "Libjpeg-Turbo 的未来"
+  },
+  {
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "source": "github.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 269, 85 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50956530",
+    "fetched_at": "2026-12-19T06:35:09Z",
+    "title_zh": "显示 HN：在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s"
+  },
+  {
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "source": "github.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 265, 18 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50954980",
+    "fetched_at": "2026-12-19T06:35:09Z",
+    "title_zh": "Swarmholler：离线搜索安娜的档案以及其他书籍和纸质目录"
+  },
+  {
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "source": "knoxcall.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from knoxcall.com. Hacker News score 235, 91 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50957204",
+    "fetched_at": "2026-12-19T06:35:08Z",
+    "title_zh": "Redis 确认 GitHub 漏洞：被劫持的帐户击中了签名密钥"
+  },
+  {
     "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
     "url": "https://www.gr.inc/releases/relic",
     "source": "gr.inc",
@@ -119,6 +218,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50928210",
     "fetched_at": "2026-12-17T07:27:39Z",
     "title_zh": "从 v4.20 开始，每个内核上的 Linux 权限提升"
+  },
+  {
+    "title": "Paper Simulation for Robotics",
+    "url": "https://github.com/leanmcp/papersolver",
+    "source": "github.com",
+    "date": "2026-12-16",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 13, 1 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50913514",
+    "fetched_at": "2026-12-19T06:35:09Z",
+    "title_zh": "机器人纸上模拟"
   },
   {
     "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
