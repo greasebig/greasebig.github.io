@@ -1,5 +1,82 @@
 [
   {
+    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "url": "https://github.com/gianklug/esp-dect",
+    "source": "github.com",
+    "date": "2026-12-20",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 45, 5 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50972864",
+    "fetched_at": "2026-12-20T06:43:24Z",
+    "title_zh": "Show HN：ESP-DECT，5 美元 ESP32-S3 上的 DECT 基站，无 DECT 芯片"
+  },
+  {
+    "title": "SSHush – a policy-aware SSH agent",
+    "url": "https://sshu.sh/",
+    "source": "sshu.sh",
+    "date": "2026-12-19",
+    "repost": true,
+    "summary": "转载 / Curated repost from sshu.sh. Hacker News score 60, 19 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50970919",
+    "fetched_at": "2026-12-20T06:43:27Z",
+    "title_zh": "SSHush – 策略感知的 SSH 代理"
+  },
+  {
+    "title": "Brilliant computer chip Diné weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "source": "righto.com",
+    "date": "2026-12-19",
+    "repost": true,
+    "summary": "转载 / Curated repost from righto.com. Hacker News score 160, 19 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50967977",
+    "fetched_at": "2026-12-20T06:43:26Z",
+    "title_zh": "出色的电脑芯片 Diné 编织"
+  },
+  {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "url": "https://github.com/the-shop/mitnc",
+    "source": "github.com",
+    "date": "2026-12-19",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 1816, 432 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50966598",
+    "fetched_at": "2026-12-20T06:43:26Z",
+    "title_zh": "MIT + NO CLAUDE 许可证 (MITNC-1.0)"
+  },
+  {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "source": "twitter.com",
+    "date": "2026-12-19",
+    "repost": true,
+    "summary": "转载 / Curated repost from twitter.com. Hacker News score 2274, 771 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50965083",
+    "fetched_at": "2026-12-20T06:43:25Z",
+    "title_zh": "人择正在成为科学自由的最大威胁之一"
+  },
+  {
+    "title": "1Password to stop using Linux devices after fake job interview led to breach",
+    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "source": "theregister.com",
+    "date": "2026-12-19",
+    "repost": true,
+    "summary": "转载 / Curated repost from theregister.com. Hacker News score 332, 306 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50965782",
+    "fetched_at": "2026-12-20T06:43:25Z",
+    "title_zh": "1Password 在虚假面试导致违规后停止使用 Linux 设备"
+  },
+  {
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "source": "lukasschwab.me",
+    "date": "2026-12-19",
+    "repost": true,
+    "summary": "转载 / Curated repost from lukasschwab.me. Hacker News score 653, 296 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50971112",
+    "fetched_at": "2026-12-20T06:43:24Z",
+    "title_zh": "不支付 Claude API 费率"
+  },
+  {
     "title": "Expanding our safeguards on AI research",
     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "source": "anthropic.com",
@@ -20,6 +97,28 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50960211",
     "fetched_at": "2026-12-19T06:35:08Z",
     "title_zh": "《赛博朋克 2077》可在 M5 Max MacBook 上的 Linux 上以 70 fps 的速度运行"
+  },
+  {
+    "title": "Lisperati 1000 DIY handheld computer (2021)",
+    "url": "https://github.com/drcode/lisperati-1000-diy",
+    "source": "github.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 115, 26 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50952429",
+    "fetched_at": "2026-12-20T06:43:28Z",
+    "title_zh": "Lisperati 1000 DIY 手持电脑 (2021)"
+  },
+  {
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame",
+    "source": "github.com",
+    "date": "2026-12-18",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 167, 66 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50945868",
+    "fetched_at": "2026-12-20T06:43:25Z",
+    "title_zh": "FLAME：改进的 LAME MP3 编码器"
   },
   {
     "title": "GPT‑Live‑1.2 with full-duplex video",
@@ -218,6 +317,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=50928210",
     "fetched_at": "2026-12-17T07:27:39Z",
     "title_zh": "从 v4.20 开始，每个内核上的 Linux 权限提升"
+  },
+  {
+    "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+    "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+    "source": "youtube.com",
+    "date": "2026-12-16",
+    "repost": true,
+    "summary": "转载 / Curated repost from youtube.com. Hacker News score 18, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50918742",
+    "fetched_at": "2026-12-20T06:43:26Z",
+    "title_zh": "Evan Czaplicki：将 SQL 拖入 90 年代 [视频]"
   },
   {
     "title": "Paper Simulation for Robotics",
