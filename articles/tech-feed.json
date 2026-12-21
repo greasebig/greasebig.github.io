@@ -1,5 +1,115 @@
 [
   {
+    "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+    "url": "https://mitncpulse.dev/",
+    "source": "mitncpulse.dev",
+    "date": "2026-12-21",
+    "repost": true,
+    "summary": "转载 / Curated repost from mitncpulse.dev. Hacker News score 84, 45 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50986383",
+    "fetched_at": "2026-12-21T07:29:06Z",
+    "title_zh": "48 小时内 7,500 个 GitHub 存储库采用了 MITNC"
+  },
+  {
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "source": "reuters.com",
+    "date": "2026-12-21",
+    "repost": true,
+    "summary": "转载 / Curated repost from reuters.com. Hacker News score 165, 95 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50984133",
+    "fetched_at": "2026-12-21T07:29:06Z",
+    "title_zh": "在智能体开始追求自己的目标后，OpenAI 停止了人工智能实验"
+  },
+  {
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "source": "twitter.com",
+    "date": "2026-12-21",
+    "repost": true,
+    "summary": "转载 / Curated repost from twitter.com. Hacker News score 213, 67 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50984921",
+    "fetched_at": "2026-12-21T07:29:05Z",
+    "title_zh": "Anthropic 设计 Rattle 来阻止机器学习研究"
+  },
+  {
+    "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "source": "ey.com",
+    "date": "2026-12-21",
+    "repost": true,
+    "summary": "转载 / Curated repost from ey.com. Hacker News score 241, 107 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50984235",
+    "fetched_at": "2026-12-21T07:29:05Z",
+    "title_zh": "安永研究发现，如果工作没有重新设计，人工智能的价值就会丧失"
+  },
+  {
+    "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+    "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "source": "tokyobrief.com",
+    "date": "2026-12-21",
+    "repost": true,
+    "summary": "转载 / Curated repost from tokyobrief.com. Hacker News score 142, 56 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50983461",
+    "fetched_at": "2026-12-21T07:29:03Z",
+    "title_zh": "日本智能手机一年行动：应用程序费用下降，4% 的人切换浏览器或搜索"
+  },
+  {
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "source": "cnbc.com",
+    "date": "2026-12-21",
+    "repost": true,
+    "summary": "转载 / Curated repost from cnbc.com. Hacker News score 426, 82 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50984048",
+    "fetched_at": "2026-12-21T07:29:03Z",
+    "title_zh": "Anthropic 阻止 Claude 被用来预训练新的人工智能模型"
+  },
+  {
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "source": "github.com",
+    "date": "2026-12-20",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 1524, 617 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50976255",
+    "fetched_at": "2026-12-21T07:29:07Z",
+    "title_zh": "阻止来自您网站的人为流量"
+  },
+  {
+    "title": "Iskierka – programming language for synthetic data generation",
+    "url": "https://github.com/wojfil/iskierka",
+    "source": "github.com",
+    "date": "2026-12-20",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 74, 5 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50981562",
+    "fetched_at": "2026-12-21T07:29:06Z",
+    "title_zh": "Iskierka – 用于生成合成数据的编程语言"
+  },
+  {
+    "title": "Goodbye, Anthropic",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "source": "verne.sh",
+    "date": "2026-12-20",
+    "repost": true,
+    "summary": "转载 / Curated repost from verne.sh. Hacker News score 1161, 568 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50983207",
+    "fetched_at": "2026-12-21T07:29:05Z",
+    "title_zh": "再见，人类"
+  },
+  {
+    "title": "Unexpected goal drift during use of an internal model",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "source": "openai.com",
+    "date": "2026-12-20",
+    "repost": true,
+    "summary": "转载 / Curated repost from openai.com. Hacker News score 215, 186 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50982847",
+    "fetched_at": "2026-12-21T07:29:03Z",
+    "title_zh": "使用内部模型期间出现意外的目标漂移"
+  },
+  {
     "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
     "url": "https://github.com/gianklug/esp-dect",
     "source": "github.com",
