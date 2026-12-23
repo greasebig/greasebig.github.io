@@ -1,5 +1,115 @@
 [
   {
+    "title": "Update: Google took down the blog post on AI search and traffic declines",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "source": "techcrunch.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from techcrunch.com. Hacker News score 17, 1 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51019267",
+    "fetched_at": "2026-12-23T07:29:11Z",
+    "title_zh": "最新消息：谷歌删除了关于人工智能搜索和流量下降的博客文章"
+  },
+  {
+    "title": "Using GitHub from IPv6-only hosts",
+    "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+    "source": "bitblueten.de",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from bitblueten.de. Hacker News score 4, 1 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51019417",
+    "fetched_at": "2026-12-23T07:29:06Z",
+    "title_zh": "从仅支持 IPv6 的主机使用 GitHub"
+  },
+  {
+    "title": "JP Morgan AI Tracker report [pdf]",
+    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+    "source": "am.jpmorgan.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from am.jpmorgan.com. Hacker News score 22, 3 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51018567",
+    "fetched_at": "2026-12-23T07:29:04Z",
+    "title_zh": "摩根大通人工智能追踪报告 [pdf]"
+  },
+  {
+    "title": "Tiny Hat Linux – the new distro for old computers",
+    "url": "https://github.com/xyproto/tinyhat",
+    "source": "github.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 73, 21 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51016887",
+    "fetched_at": "2026-12-23T07:29:00Z",
+    "title_zh": "Tiny Hat Linux – 适用于旧电脑的新发行版"
+  },
+  {
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "source": "metr.org",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from metr.org. Hacker News score 33, 6 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51019266",
+    "fetched_at": "2026-12-23T07:28:54Z",
+    "title_zh": "对 Anthropic 的代理控制和监控系统的独立评估"
+  },
+  {
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "source": "github.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 121, 5 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51018472",
+    "fetched_at": "2026-12-23T07:28:52Z",
+    "title_zh": "UTM 5 为 Apple 虚拟化带来快照和一次性虚拟机"
+  },
+  {
+    "title": "Anthropic's Crypto-Notes",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "source": "github.com",
+    "date": "2026-12-22",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 197, 78 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51012335",
+    "fetched_at": "2026-12-23T07:29:09Z",
+    "title_zh": "Anthropic 的加密货币票据"
+  },
+  {
+    "title": "The Blood programming language",
+    "url": "https://github.com/anomalyco/blood",
+    "source": "github.com",
+    "date": "2026-12-22",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 447, 227 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51013015",
+    "fetched_at": "2026-12-23T07:29:02Z",
+    "title_zh": "Blood 编程语言"
+  },
+  {
+    "title": "Google got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "source": "blog.google",
+    "date": "2026-12-22",
+    "repost": true,
+    "summary": "转载 / Curated repost from blog.google. Hacker News score 380, 174 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51012173",
+    "fetched_at": "2026-12-23T07:28:58Z",
+    "title_zh": "谷歌让Gemini重回前沿"
+  },
+  {
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "source": "mistral.ai",
+    "date": "2026-12-22",
+    "repost": true,
+    "summary": "转载 / Curated repost from mistral.ai. Hacker News score 1454, 298 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51008586",
+    "fetched_at": "2026-12-23T07:28:56Z",
+    "title_zh": "Mistral Discovery：尖端人工智能掌握在科学家手中"
+  },
+  {
     "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
     "url": "https://github.com/day50-dev/unrefuse",
     "source": "github.com",
