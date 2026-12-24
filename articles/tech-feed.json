@@ -1,5 +1,104 @@
 [
   {
+    "title": "Did OpenAI just ban Codex from composing music through code?",
+    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "source": "reddit.com",
+    "date": "2026-12-24",
+    "repost": true,
+    "summary": "转载 / Curated repost from reddit.com. Hacker News score 73, 36 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51033607",
+    "fetched_at": "2026-12-24T07:34:45Z",
+    "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？"
+  },
+  {
+    "title": "A sonnet for another machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "source": "openai.com",
+    "date": "2026-12-24",
+    "repost": true,
+    "summary": "转载 / Curated repost from openai.com. Hacker News score 343, 342 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51032133",
+    "fetched_at": "2026-12-24T07:34:43Z",
+    "title_zh": "另一台机器的十四行诗"
+  },
+  {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "source": "e2b.dev",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from e2b.dev. Hacker News score 156, 77 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51028083",
+    "fetched_at": "2026-12-24T07:34:45Z",
+    "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor"
+  },
+  {
+    "title": "Ono-Sendai Model 7",
+    "url": "https://runbeyondreality.com/",
+    "source": "runbeyondreality.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from runbeyondreality.com. Hacker News score 60, 27 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51030392",
+    "fetched_at": "2026-12-24T07:34:45Z",
+    "title_zh": "小野仙台模型 7"
+  },
+  {
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "source": "vectorware.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from vectorware.com. Hacker News score 343, 130 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51025260",
+    "fetched_at": "2026-12-24T07:34:44Z",
+    "title_zh": "用普通 Rust 击败优化的 CUDA"
+  },
+  {
+    "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+    "source": "hippocraticpost.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from hippocraticpost.com. Hacker News score 115, 39 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51028871",
+    "fetched_at": "2026-12-24T07:34:44Z",
+    "title_zh": "新研究表明运动不会导致男性房颤"
+  },
+  {
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "source": "righto.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from righto.com. Hacker News score 166, 41 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51028154",
+    "fetched_at": "2026-12-24T07:34:44Z",
+    "title_zh": "对播放圣诞歌曲的 2021 世纪 80 年代微型芯片进行逆向工程（2021）"
+  },
+  {
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "source": "micjm.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from micjm.com. Hacker News score 411, 208 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51030873",
+    "fetched_at": "2026-12-24T07:34:43Z",
+    "title_zh": "Opus 5.6 超过 Opus 5.5 成为最居高临下的型号"
+  },
+  {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "source": "adriankrebs.ch",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from adriankrebs.ch. Hacker News score 413, 192 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51026332",
+    "fetched_at": "2026-12-24T07:34:43Z",
+    "title_zh": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪"
+  },
+  {
     "title": "Update: Google took down the blog post on AI search and traffic declines",
     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
     "source": "techcrunch.com",
@@ -64,6 +163,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51018472",
     "fetched_at": "2026-12-23T07:28:52Z",
     "title_zh": "UTM 5 为 Apple 虚拟化带来快照和一次性虚拟机"
+  },
+  {
+    "title": "New Inkling Interaction Model",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "source": "thinkingmachines.ai",
+    "date": "2026-12-22",
+    "repost": true,
+    "summary": "转载 / Curated repost from thinkingmachines.ai. Hacker News score 18, 2 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51011477",
+    "fetched_at": "2026-12-24T07:34:43Z",
+    "title_zh": "新的交互模型"
   },
   {
     "title": "Anthropic's Crypto-Notes",
