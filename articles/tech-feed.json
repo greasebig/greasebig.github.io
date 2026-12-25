@@ -1,5 +1,71 @@
 [
   {
+    "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+    "url": "https://github.com/Ionavel/WPSplinter-askey",
+    "source": "github.com",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 23, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045685",
+    "fetched_at": "2026-12-25T07:47:52Z",
+    "title_zh": "Askey RTF3505VW (Movistar) 的 Broadcom WPS RCE 漏洞"
+  },
+  {
+    "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+    "url": "https://regolith-desktop.com/",
+    "source": "regolith-desktop.com",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from regolith-desktop.com. Hacker News score 5, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51046821",
+    "fetched_at": "2026-12-25T07:47:51Z",
+    "title_zh": "Regolith：适用于 Debian 和 Ubuntu Linux 的注重生产力的桌面环境"
+  },
+  {
+    "title": "Zerotier Data Security Incident",
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "source": "status.zerotier.com",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from status.zerotier.com. Hacker News score 88, 42 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045551",
+    "fetched_at": "2026-12-25T07:47:50Z",
+    "title_zh": "Zerotier数据安全事件"
+  },
+  {
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "source": "github.com",
+    "date": "2026-12-24",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 479, 209 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51042083",
+    "fetched_at": "2026-12-25T07:47:55Z",
+    "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐"
+  },
+  {
+    "title": "Ombrine – a web browser written from scratch in Go",
+    "url": "https://github.com/ombrine/ombrine",
+    "source": "github.com",
+    "date": "2026-12-24",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 76, 59 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51043687",
+    "fetched_at": "2026-12-25T07:47:54Z",
+    "title_zh": "Ombrine – 用 Go 从头开始​​编写的 Web 浏览器"
+  },
+  {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "source": "vectorwire.ai",
+    "date": "2026-12-24",
+    "repost": true,
+    "summary": "转载 / Curated repost from vectorwire.ai. Hacker News score 1179, 717 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51036170",
+    "fetched_at": "2026-12-25T07:47:52Z",
+    "title_zh": "黄仁勋表示英伟达现在将成为一家前沿人工智能模型公司"
+  },
+  {
     "title": "Did OpenAI just ban Codex from composing music through code?",
     "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
     "source": "reddit.com",
@@ -20,6 +86,28 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51032133",
     "fetched_at": "2026-12-24T07:34:43Z",
     "title_zh": "另一台机器的十四行诗"
+  },
+  {
+    "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+    "url": "https://www.elarisbrowser.com/",
+    "source": "elarisbrowser.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from elarisbrowser.com. Hacker News score 37, 5 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51029005",
+    "fetched_at": "2026-12-25T07:47:55Z",
+    "title_zh": "Show HN：Elaris – 由 Ladybird 提供支持的专注于 UX 的浏览器"
+  },
+  {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "source": "semafor.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from semafor.com. Hacker News score 1434, 499 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51027595",
+    "fetched_at": "2026-12-25T07:47:50Z",
+    "title_zh": "开源人工智能支持者正在组织一场华盛顿之战"
   },
   {
     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -170,9 +258,9 @@
     "source": "thinkingmachines.ai",
     "date": "2026-12-22",
     "repost": true,
-    "summary": "转载 / Curated repost from thinkingmachines.ai. Hacker News score 18, 2 comments. Click through to read the original article.",
+    "summary": "转载 / Curated repost from thinkingmachines.ai. Hacker News score 236, 44 comments. Click through to read the original article.",
     "discussion_url": "https://news.ycombinator.com/item?id=51011477",
-    "fetched_at": "2026-12-24T07:34:43Z",
+    "fetched_at": "2026-12-25T07:47:53Z",
     "title_zh": "新的交互模型"
   },
   {
@@ -262,6 +350,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51000839",
     "fetched_at": "2026-12-22T07:40:26Z",
     "title_zh": "DeepSeek 的价格可能会导致 Anthropic 影响政府法规"
+  },
+  {
+    "title": "Getting Started with Open Models",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "source": "gist.github.com",
+    "date": "2026-12-21",
+    "repost": true,
+    "summary": "转载 / Curated repost from gist.github.com. Hacker News score 961, 138 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=50991550",
+    "fetched_at": "2026-12-25T07:47:50Z",
+    "title_zh": "开放模型入门"
   },
   {
     "title": "Google Antigravity on Android and iOS",
