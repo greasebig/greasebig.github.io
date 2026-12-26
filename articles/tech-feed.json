@@ -1,5 +1,104 @@
 [
   {
+    "title": "FTLC is a _fast_ C and C++ compiler",
+    "url": "https://github.com/rysana-os/ftlc",
+    "source": "github.com",
+    "date": "2026-12-26",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 32, 21 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51056627",
+    "fetched_at": "2026-12-26T07:28:46Z",
+    "title_zh": "FTLC 是一款_快速_的 C 和 C++ 编译器"
+  },
+  {
+    "title": "Thin NbP wires outperform copper in computer chips",
+    "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "source": "asminternational.org",
+    "date": "2026-12-26",
+    "repost": true,
+    "summary": "转载 / Curated repost from asminternational.org. Hacker News score 58, 35 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51055742",
+    "fetched_at": "2026-12-26T07:28:42Z",
+    "title_zh": "超薄NbP导线在计算机芯片中的性能优于铜"
+  },
+  {
+    "title": "You Are Not Google",
+    "url": "https://thiesen.dev/posts/you-are-not-google/",
+    "source": "thiesen.dev",
+    "date": "2026-12-26",
+    "repost": true,
+    "summary": "转载 / Curated repost from thiesen.dev. Hacker News score 36, 7 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51057654",
+    "fetched_at": "2026-12-26T07:28:40Z",
+    "title_zh": "您不是 Google"
+  },
+  {
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "source": "twitter.com",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from twitter.com. Hacker News score 329, 209 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51053188",
+    "fetched_at": "2026-12-26T07:28:57Z",
+    "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和防护措施的“偏执”"
+  },
+  {
+    "title": "Leonard Bernstein – What is a Melody? [video]",
+    "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+    "source": "youtube.com",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from youtube.com. Hacker News score 106, 14 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51051835",
+    "fetched_at": "2026-12-26T07:28:55Z",
+    "title_zh": "伦纳德·伯恩斯坦——什么是旋律？[视频]"
+  },
+  {
+    "title": "C-Portify: USB-B to USB-C conversion kit",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "source": "github.com",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 192, 50 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51047663",
+    "fetched_at": "2026-12-26T07:28:53Z",
+    "title_zh": "C-Portify：USB-B转USB-C转换套件"
+  },
+  {
+    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "url": "https://github.com/daedlock/hyperbox",
+    "source": "github.com",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 160, 87 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51053511",
+    "fetched_at": "2026-12-26T07:28:51Z",
+    "title_zh": "Daedlock/hyperbox：超快速电子邮件客户端。Linux、macOS 和 Windows"
+  },
+  {
+    "title": "The Grug Brained Developer (2022)",
+    "url": "https://grugbrain.dev/",
+    "source": "grugbrain.dev",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from grugbrain.dev. Hacker News score 630, 199 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51049398",
+    "fetched_at": "2026-12-26T07:28:48Z",
+    "title_zh": "《原始人开发者》（2022）"
+  },
+  {
+    "title": "Inference Cooperative",
+    "url": "https://docs.inference.coop/",
+    "source": "docs.inference.coop",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from docs.inference.coop. Hacker News score 351, 119 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51050669",
+    "fetched_at": "2026-12-26T07:28:44Z",
+    "title_zh": "推理合作"
+  },
+  {
     "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
     "url": "https://github.com/Ionavel/WPSplinter-askey",
     "source": "github.com",
@@ -88,6 +187,17 @@
     "title_zh": "另一台机器的十四行诗"
   },
   {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "source": "semafor.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from semafor.com. Hacker News score 1917, 693 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51027595",
+    "fetched_at": "2026-12-26T07:28:59Z",
+    "title_zh": "开源人工智能的支持者正在为华盛顿的一场斗争组织起来"
+  },
+  {
     "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
     "url": "https://www.elarisbrowser.com/",
     "source": "elarisbrowser.com",
@@ -97,17 +207,6 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51029005",
     "fetched_at": "2026-12-25T07:47:55Z",
     "title_zh": "Show HN：Elaris – 由 Ladybird 提供支持的专注于 UX 的浏览器"
-  },
-  {
-    "title": "Open-source AI backers are organizing for a Washington fight",
-    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-    "source": "semafor.com",
-    "date": "2026-12-23",
-    "repost": true,
-    "summary": "转载 / Curated repost from semafor.com. Hacker News score 1434, 499 comments. Click through to read the original article.",
-    "discussion_url": "https://news.ycombinator.com/item?id=51027595",
-    "fetched_at": "2026-12-25T07:47:50Z",
-    "title_zh": "开源人工智能支持者正在组织一场华盛顿之战"
   },
   {
     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
