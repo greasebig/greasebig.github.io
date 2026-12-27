@@ -1,5 +1,93 @@
 [
   {
+    "title": "New Model Decay",
+    "url": "https://jeremycai.com/writing/new-model-decay",
+    "source": "jeremycai.com",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from jeremycai.com. Hacker News score 38, 30 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51070318",
+    "fetched_at": "2026-12-27T07:27:57Z",
+    "title_zh": "新模式衰落"
+  },
+  {
+    "title": "Parrot – Find tests that pass without testing anything",
+    "url": "https://github.com/ghassan-gaidi/parrot",
+    "source": "github.com",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 24, 9 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51070233",
+    "fetched_at": "2026-12-27T07:27:56Z",
+    "title_zh": "Parrot – 查找无需测试任何内容即可通过的测试"
+  },
+  {
+    "title": "Show HN: An ESP32 Car Gauge",
+    "url": "https://github.com/zhengnanli/round-gauge",
+    "source": "github.com",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 54, 19 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069573",
+    "fetched_at": "2026-12-27T07:27:56Z",
+    "title_zh": "Show HN：ESP32 汽车仪表"
+  },
+  {
+    "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+    "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+    "source": "github.com",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 52, 10 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069516",
+    "fetched_at": "2026-12-27T07:27:56Z",
+    "title_zh": "离线 2026 年 IRS Schedule C 银行 CSV 分类器"
+  },
+  {
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "source": "intel.com",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from intel.com. Hacker News score 13, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51070459",
+    "fetched_at": "2026-12-27T07:27:56Z",
+    "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备"
+  },
+  {
+    "title": "Dither is a programming language for creative coding",
+    "url": "https://dither-lang.netlify.app/",
+    "source": "dither-lang.netlify.app",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from dither-lang.netlify.app. Hacker News score 54, 7 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51070142",
+    "fetched_at": "2026-12-27T07:27:55Z",
+    "title_zh": "Dither 是一种用于创意编码的编程语言"
+  },
+  {
+    "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+    "url": "https://osaidefense.org/",
+    "source": "osaidefense.org",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from osaidefense.org. Hacker News score 87, 14 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51070257",
+    "fetched_at": "2026-12-27T07:27:54Z",
+    "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能"
+  },
+  {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": "epoch.ai",
+    "date": "2026-12-26",
+    "repost": true,
+    "summary": "转载 / Curated repost from epoch.ai. Hacker News score 961, 387 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51062875",
+    "fetched_at": "2026-12-27T07:27:55Z",
+    "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型"
+  },
+  {
     "title": "FTLC is a _fast_ C and C++ compiler",
     "url": "https://github.com/rysana-os/ftlc",
     "source": "github.com",
@@ -31,6 +119,28 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51057654",
     "fetched_at": "2026-12-26T07:28:40Z",
     "title_zh": "您不是 Google"
+  },
+  {
+    "title": "Rethinking the Linux desktop as a terminal multiplexer",
+    "url": "https://ratspace.io/",
+    "source": "ratspace.io",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from ratspace.io. Hacker News score 69, 30 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51047491",
+    "fetched_at": "2026-12-27T07:27:58Z",
+    "title_zh": "重新思考 Linux 桌面作为终端多路复用器"
+  },
+  {
+    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+    "url": "https://github.com/bazelbuild/bazel/issues/32824",
+    "source": "github.com",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 178, 34 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51052680",
+    "fetched_at": "2026-12-27T07:27:58Z",
+    "title_zh": "Skymetal 项目：将 Bazel 从 Java 逐步移植到 Rust"
   },
   {
     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
