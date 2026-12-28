@@ -1,5 +1,104 @@
 [
   {
+    "title": "Time for Anthropic to Build the Tower",
+    "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+    "source": "kevin.burke.dev",
+    "date": "2026-12-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from kevin.burke.dev. Hacker News score 35, 10 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081568",
+    "fetched_at": "2026-12-28T08:25:20Z",
+    "title_zh": "Anthropic 建造大厦的时候到了"
+  },
+  {
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "source": "royalsociety.org",
+    "date": "2026-12-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from royalsociety.org. Hacker News score 117, 65 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079804",
+    "fetched_at": "2026-12-28T08:25:17Z",
+    "title_zh": "2050年的AI：三种痴迷和一种乌托邦"
+  },
+  {
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "source": "twitter.com",
+    "date": "2026-12-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from twitter.com. Hacker News score 1153, 323 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080837",
+    "fetched_at": "2026-12-28T08:25:14Z",
+    "title_zh": "Anthropic工程师确认在Claude Desktop中植入木马"
+  },
+  {
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "source": "axxzywastaken.github.io",
+    "date": "2026-12-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from axxzywastaken.github.io. Hacker News score 439, 235 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080048",
+    "fetched_at": "2026-12-28T08:25:12Z",
+    "title_zh": "M4 Max（Linux）：电池续航时间提升高达 2.8 倍"
+  },
+  {
+    "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+    "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "source": "media.ccc.de",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from media.ccc.de. Hacker News score 91, 16 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51075346",
+    "fetched_at": "2026-12-28T08:25:33Z",
+    "title_zh": "Jucheware：朝鲜IT工作者的日常软件 [视频]"
+  },
+  {
+    "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+    "source": "runtimenotes.com",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from runtimenotes.com. Hacker News score 58, 2 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079145",
+    "fetched_at": "2026-12-28T08:25:31Z",
+    "title_zh": "在单块 GB10 上优化 DeepSeek-v4.1-Flash-1214 推理"
+  },
+  {
+    "title": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "source": "asahilinux.org",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from asahilinux.org. Hacker News score 502, 202 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51072336",
+    "fetched_at": "2026-12-28T08:25:26Z",
+    "title_zh": "Asahi Linux 进度 Linux 7.4"
+  },
+  {
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "source": "twitter.com",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from twitter.com. Hacker News score 315, 270 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079241",
+    "fetched_at": "2026-12-28T08:25:24Z",
+    "title_zh": "Anthropic工程师：“在某些情况下，应允许Claude杀人”"
+  },
+  {
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "source": "epoch.ai",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from epoch.ai. Hacker News score 402, 311 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51073598",
+    "fetched_at": "2026-12-28T08:25:22Z",
+    "title_zh": "英伟达的人工智能芯片占全球EUV产能的6–9%，高于2023年的1%"
+  },
+  {
     "title": "New Model Decay",
     "url": "https://jeremycai.com/writing/new-model-decay",
     "source": "jeremycai.com",
@@ -295,6 +394,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51032133",
     "fetched_at": "2026-12-24T07:34:43Z",
     "title_zh": "另一台机器的十四行诗"
+  },
+  {
+    "title": "I built a camera lens that works like the human eye [video]",
+    "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+    "source": "youtube.com",
+    "date": "2026-12-23",
+    "repost": true,
+    "summary": "转载 / Curated repost from youtube.com. Hacker News score 174, 17 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51023882",
+    "fetched_at": "2026-12-28T08:25:28Z",
+    "title_zh": "我制作了一个像人眼一样工作的相机镜头【视频】"
   },
   {
     "title": "Open-source AI backers are organizing for a Washington fight",
