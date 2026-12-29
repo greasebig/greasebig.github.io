@@ -1,5 +1,93 @@
 [
   {
+    "title": "Inference Cooperative",
+    "url": "https://inference.coop/",
+    "source": "inference.coop",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from inference.coop. Hacker News score 78, 11 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51096845",
+    "fetched_at": "2026-12-29T08:32:12Z",
+    "title_zh": "推理合作社"
+  },
+  {
+    "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+    "url": "https://github.com/JacksonDam/32Silicon",
+    "source": "github.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 13, 1 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51099304",
+    "fetched_at": "2026-12-29T08:32:11Z",
+    "title_zh": "32Silicon – 在 Apple Silicon 上运行 32 位 Mac 应用程序，无需 Rosetta"
+  },
+  {
+    "title": "OpenRouter for Uncensored Models",
+    "url": "https://openuncensored.com",
+    "source": "openuncensored.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from openuncensored.com. Hacker News score 214, 92 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51097527",
+    "fetched_at": "2026-12-29T08:32:09Z",
+    "title_zh": "适用于无审查模型的 OpenRouter"
+  },
+  {
+    "title": "rm -rf /usr (2011)",
+    "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "source": "github.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 61, 12 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51099356",
+    "fetched_at": "2026-12-29T08:32:09Z",
+    "title_zh": "rm -rf /usr (2011)"
+  },
+  {
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "source": "support.claude.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from support.claude.com. Hacker News score 515, 346 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51097445",
+    "fetched_at": "2026-12-29T08:32:07Z",
+    "title_zh": "删除 Claude 的欺诈预防测试"
+  },
+  {
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "source": "lwn.net",
+    "date": "2026-12-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from lwn.net. Hacker News score 775, 363 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093501",
+    "fetched_at": "2026-12-29T08:32:11Z",
+    "title_zh": "由于缺乏资金，Linux 手册页不再维护"
+  },
+  {
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "source": "github.com",
+    "date": "2026-12-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 924, 320 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093851",
+    "fetched_at": "2026-12-29T08:32:10Z",
+    "title_zh": "检查 Claude Desktop 的隐藏设备检查是否在您的计算机上运行"
+  },
+  {
+    "title": "Claymation with Three.js",
+    "url": "https://github.com/fournarin/claymation",
+    "source": "github.com",
+    "date": "2026-12-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 806, 137 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51090336",
+    "fetched_at": "2026-12-29T08:32:09Z",
+    "title_zh": "使用 Three.js 进行粘土动画"
+  },
+  {
     "title": "Time for Anthropic to Build the Tower",
     "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
     "source": "kevin.burke.dev",
@@ -42,6 +130,28 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51080048",
     "fetched_at": "2026-12-28T08:25:12Z",
     "title_zh": "M4 Max（Linux）：电池续航时间提升高达 2.8 倍"
+  },
+  {
+    "title": "Lockfree Programming: A Mental Model",
+    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "source": "xorvoid.com",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from xorvoid.com. Hacker News score 127, 29 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069475",
+    "fetched_at": "2026-12-29T08:32:14Z",
+    "title_zh": "无锁编程：一种思维模型"
+  },
+  {
+    "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+    "url": "https://github.com/kklemon/gpucc",
+    "source": "github.com",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 27, 8 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079151",
+    "fetched_at": "2026-12-29T08:32:10Z",
+    "title_zh": "Show HN：gpucc – 一个完全基于 GPU 的实验性 C 编译器"
   },
   {
     "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
