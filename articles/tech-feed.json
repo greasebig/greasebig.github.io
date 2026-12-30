@@ -1,5 +1,85 @@
 [
   {
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "source": "twitter.com",
+    "date": "2026-12-30",
+    "repost": true,
+    "summary": "转载 / Curated repost from twitter.com. Hacker News score 286, 134 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51114459",
+    "fetched_at": "2026-12-30T08:06:33Z"
+  },
+  {
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "url": "https://github.com/colombo-77/trapman",
+    "source": "github.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 104, 13 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51102137",
+    "fetched_at": "2026-12-30T08:06:45Z"
+  },
+  {
+    "title": "Small, quirky, needy: building language models from scratch [video]",
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "source": "media.ccc.de",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from media.ccc.de. Hacker News score 266, 33 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51106023",
+    "fetched_at": "2026-12-30T08:06:43Z"
+  },
+  {
+    "title": "An image diffusion model inside a font",
+    "url": "https://glyphs.maxbridgland.com/",
+    "source": "glyphs.maxbridgland.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from glyphs.maxbridgland.com. Hacker News score 26, 4 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51099688",
+    "fetched_at": "2026-12-30T08:06:41Z"
+  },
+  {
+    "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+    "url": "https://pentester.ca/blog/troomi",
+    "source": "pentester.ca",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from pentester.ca. Hacker News score 174, 65 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51108351",
+    "fetched_at": "2026-12-30T08:06:40Z"
+  },
+  {
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin",
+    "source": "github.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 510, 133 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51105330",
+    "fetched_at": "2026-12-30T08:06:38Z"
+  },
+  {
+    "title": "We have forgotten that privacy is a means, not a goal [video]",
+    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "source": "media.ccc.de",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from media.ccc.de. Hacker News score 201, 101 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51108394",
+    "fetched_at": "2026-12-30T08:06:37Z"
+  },
+  {
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "source": "openwall.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from openwall.com. Hacker News score 226, 37 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51109304",
+    "fetched_at": "2026-12-30T08:06:35Z"
+  },
+  {
     "title": "Inference Cooperative",
     "url": "https://inference.coop/",
     "source": "inference.coop",
@@ -132,6 +212,17 @@
     "title_zh": "M4 Max（Linux）：电池续航时间提升高达 2.8 倍"
   },
   {
+    "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+    "url": "https://github.com/kklemon/gpucc",
+    "source": "github.com",
+    "date": "2026-12-27",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 123, 65 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079151",
+    "fetched_at": "2026-12-30T08:06:48Z",
+    "title_zh": "Show HN：gpucc – 一个完全基于 GPU 的实验性 C 编译器"
+  },
+  {
     "title": "Lockfree Programming: A Mental Model",
     "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
     "source": "xorvoid.com",
@@ -141,17 +232,6 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51069475",
     "fetched_at": "2026-12-29T08:32:14Z",
     "title_zh": "无锁编程：一种思维模型"
-  },
-  {
-    "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-    "url": "https://github.com/kklemon/gpucc",
-    "source": "github.com",
-    "date": "2026-12-27",
-    "repost": true,
-    "summary": "转载 / Curated repost from github.com. Hacker News score 27, 8 comments. Click through to read the original article.",
-    "discussion_url": "https://news.ycombinator.com/item?id=51079151",
-    "fetched_at": "2026-12-29T08:32:10Z",
-    "title_zh": "Show HN：gpucc – 一个完全基于 GPU 的实验性 C 编译器"
   },
   {
     "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
@@ -328,6 +408,16 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51057654",
     "fetched_at": "2026-12-26T07:28:40Z",
     "title_zh": "您不是 Google"
+  },
+  {
+    "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+    "url": "https://github.com/ReBIOS-Project/ReBIOS",
+    "source": "github.com",
+    "date": "2026-12-25",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 122, 75 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51046697",
+    "fetched_at": "2026-12-30T08:06:49Z"
   },
   {
     "title": "Rethinking the Linux desktop as a terminal multiplexer",
