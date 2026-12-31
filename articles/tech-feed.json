@@ -1,5 +1,82 @@
 [
   {
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "source": "reddit.com",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from reddit.com. Hacker News score 477, 119 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51127182",
+    "fetched_at": "2026-12-31T08:08:12Z",
+    "title_zh": "Anthropic 将间谍软件 Umber Finch 更换为另一种间谍软件：Glistening Summit"
+  },
+  {
+    "title": "Request Your Claude Data",
+    "url": "https://declauding.org/",
+    "source": "declauding.org",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from declauding.org. Hacker News score 246, 36 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51128612",
+    "fetched_at": "2026-12-31T08:08:10Z",
+    "title_zh": "请求您的 Claude 数据"
+  },
+  {
+    "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
+    "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+    "source": "reclaimthenet.org",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from reclaimthenet.org. Hacker News score 7, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51129875",
+    "fetched_at": "2026-12-31T08:08:03Z",
+    "title_zh": "加利福尼亚州禁止使用不会在您的图片上添加标签的免费人工智能工具"
+  },
+  {
+    "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+    "url": "https://arxiv.org/abs/2612.40127",
+    "source": "arxiv.org",
+    "date": "2026-12-30",
+    "repost": true,
+    "summary": "转载 / Curated repost from arxiv.org. Hacker News score 124, 41 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51125566",
+    "fetched_at": "2026-12-31T08:08:19Z",
+    "title_zh": "当模型偏好人类强烈拒绝的事物时：开放式领域的修订"
+  },
+  {
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "source": "nytimes.com",
+    "date": "2026-12-30",
+    "repost": true,
+    "summary": "转载 / Curated repost from nytimes.com. Hacker News score 509, 412 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51121955",
+    "fetched_at": "2026-12-31T08:08:14Z",
+    "title_zh": "SpaceX 使用 Anthropic AI 来训练 Grok"
+  },
+  {
+    "title": "Oooops they did it again [video]",
+    "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+    "source": "streaming.media.ccc.de",
+    "date": "2026-12-30",
+    "repost": true,
+    "summary": "转载 / Curated repost from streaming.media.ccc.de. Hacker News score 88, 37 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51112272",
+    "fetched_at": "2026-12-31T08:08:07Z",
+    "title_zh": "哎呀，他们又来了 [视频]"
+  },
+  {
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "source": "github.com",
+    "date": "2026-12-30",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 523, 156 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51120843",
+    "fetched_at": "2026-12-31T08:07:57Z",
+    "title_zh": "Shrooms.md – 供您的代理人使用的娱乐性药物"
+  },
+  {
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "source": "twitter.com",
@@ -8,6 +85,28 @@
     "summary": "转载 / Curated repost from twitter.com. Hacker News score 286, 134 comments. Click through to read the original article.",
     "discussion_url": "https://news.ycombinator.com/item?id=51114459",
     "fetched_at": "2026-12-30T08:06:33Z"
+  },
+  {
+    "title": "Reverse engineering the Loona pet robot's local protocol",
+    "url": "https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md",
+    "source": "github.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 5, 1 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51110617",
+    "fetched_at": "2026-12-31T08:08:16Z",
+    "title_zh": "对Loona宠物机器人的本地协议进行逆向工程"
+  },
+  {
+    "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+    "url": "https://github.com/dndx/phantun",
+    "source": "github.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 27, 2 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51104151",
+    "fetched_at": "2026-12-31T08:08:05Z",
+    "title_zh": "一款基于Rust的轻量级、快速的UDP转TCP混淆器"
   },
   {
     "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
@@ -133,6 +232,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51097445",
     "fetched_at": "2026-12-29T08:32:07Z",
     "title_zh": "删除 Claude 的欺诈预防测试"
+  },
+  {
+    "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+    "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+    "source": "media.ccc.de",
+    "date": "2026-12-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from media.ccc.de. Hacker News score 97, 11 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51095175",
+    "fetched_at": "2026-12-31T08:08:00Z",
+    "title_zh": "我们在 ESP32-C3 上实现了基于 Wi-Fi 的距离测量 [视频]"
   },
   {
     "title": "Linux man-pages are no longer maintained due to lack of funding",
