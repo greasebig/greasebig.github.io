@@ -1,5 +1,115 @@
 [
   {
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "source": "github.com",
+    "date": "2027-01-01",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 66, 12 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51143884",
+    "fetched_at": "2027-01-01T08:37:36Z",
+    "title_zh": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析"
+  },
+  {
+    "title": "\"Good Enough\" Local Inference on Mac",
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "source": "wwws.nightwatchcybersecurity.com",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from wwws.nightwatchcybersecurity.com. Hacker News score 265, 155 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51132881",
+    "fetched_at": "2027-01-01T08:37:41Z",
+    "title_zh": "Mac 上的“足够好”本地推理"
+  },
+  {
+    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "source": "jonglage.net",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from jonglage.net. Hacker News score 51, 12 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51139410",
+    "fetched_at": "2027-01-01T08:37:40Z",
+    "title_zh": "克劳德·香农：杂耍的科学方面 (1993) [pdf]"
+  },
+  {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "source": "mooth.ai",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from mooth.ai. Hacker News score 1391, 484 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51133672",
+    "fetched_at": "2027-01-01T08:37:40Z",
+    "title_zh": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码"
+  },
+  {
+    "title": "Home Assistant, beyond the light switch",
+    "url": "https://dr-knz.net/ha/",
+    "source": "dr-knz.net",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from dr-knz.net. Hacker News score 162, 85 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51133521",
+    "fetched_at": "2027-01-01T08:37:39Z",
+    "title_zh": "家庭助理，超越电灯开关"
+  },
+  {
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "source": "science.org",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from science.org. Hacker News score 187, 132 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51139415",
+    "fetched_at": "2027-01-01T08:37:39Z",
+    "title_zh": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题"
+  },
+  {
+    "title": "Espix: A small Unix-like operating system for the ESP32",
+    "url": "https://github.com/RoanBrand/espix",
+    "source": "github.com",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 50, 8 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51128948",
+    "fetched_at": "2027-01-01T08:37:38Z",
+    "title_zh": "Espix：适用于 ESP32 的小型类 Unix 操作系统"
+  },
+  {
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "source": "github.com",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 882, 606 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51134890",
+    "fetched_at": "2027-01-01T08:37:37Z",
+    "title_zh": "克劳德·西夫特 灯塔证据"
+  },
+  {
+    "title": "Optimus Gen 3 plays soccer [video]",
+    "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "source": "youtube.com",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from youtube.com. Hacker News score 111, 89 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51137210",
+    "fetched_at": "2027-01-01T08:37:37Z",
+    "title_zh": "Optimus Gen 3 踢足球 [视频]"
+  },
+  {
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "source": "river.ai",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from river.ai. Hacker News score 821, 196 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51136885",
+    "fetched_at": "2027-01-01T08:37:36Z",
+    "title_zh": "River-1-Base：2.66T参数开放重量模型"
+  },
+  {
     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
     "source": "reddit.com",
