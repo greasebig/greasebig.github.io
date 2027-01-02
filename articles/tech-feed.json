@@ -1,5 +1,71 @@
 [
   {
+    "title": "Blood language: More sweat and tears than proper benchmarking",
+    "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "source": "gist.github.com",
+    "date": "2027-01-02",
+    "repost": true,
+    "summary": "转载 / Curated repost from gist.github.com. Hacker News score 45, 16 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51156787",
+    "fetched_at": "2027-01-02T07:57:19Z",
+    "title_zh": "血泪教训：流的汗水和泪水比正规的对标多得多"
+  },
+  {
+    "title": "Gandi.net outage, looks to be a security incident",
+    "url": "https://status.gandi.net",
+    "source": "status.gandi.net",
+    "date": "2027-01-01",
+    "repost": true,
+    "summary": "转载 / Curated repost from status.gandi.net. Hacker News score 37, 9 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51153254",
+    "fetched_at": "2027-01-02T07:57:41Z",
+    "title_zh": "Gandi.net 发生宕机，似乎是一起安全事件"
+  },
+  {
+    "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+    "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+    "source": "media.ccc.de",
+    "date": "2027-01-01",
+    "repost": true,
+    "summary": "转载 / Curated repost from media.ccc.de. Hacker News score 85, 10 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51148809",
+    "fetched_at": "2027-01-02T07:57:33Z",
+    "title_zh": "内核是可选的：在用户空间中运行Wi-Fi驱动程序[视频]"
+  },
+  {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "source": "lesswrong.com",
+    "date": "2027-01-01",
+    "repost": true,
+    "summary": "转载 / Curated repost from lesswrong.com. Hacker News score 296, 106 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51148557",
+    "fetched_at": "2027-01-02T07:57:31Z",
+    "title_zh": "更新后的Claude似乎更愿意实施用户跟踪"
+  },
+  {
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "source": "timjansen.id",
+    "date": "2027-01-01",
+    "repost": true,
+    "summary": "转载 / Curated repost from timjansen.id. Hacker News score 362, 220 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51147905",
+    "fetched_at": "2027-01-02T07:57:28Z",
+    "title_zh": "人工智能时代Show HN的挫折"
+  },
+  {
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "source": "arxiv.org",
+    "date": "2027-01-01",
+    "repost": true,
+    "summary": "转载 / Curated repost from arxiv.org. Hacker News score 209, 32 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51152038",
+    "fetched_at": "2027-01-02T07:57:24Z",
+    "title_zh": "仅用 18 KiB 的 C 代码即可在不使用 AI 的情况下检测语音"
+  },
+  {
     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
     "url": "https://github.com/openai/codex/issues/71902",
     "source": "github.com",
@@ -9,6 +75,28 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51143884",
     "fetched_at": "2027-01-01T08:37:36Z",
     "title_zh": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析"
+  },
+  {
+    "title": "Unified PyTorch+Triton lib for 1-layer shared KV cache inference and training",
+    "url": "https://github.com/Zefan-Cai/LastKV",
+    "source": "github.com",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 11, 0 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51130214",
+    "fetched_at": "2027-01-02T07:57:38Z",
+    "title_zh": "用于单层共享KV缓存推理和训练的统一PyTorch + Triton库"
+  },
+  {
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "source": "river.ai",
+    "date": "2026-12-31",
+    "repost": true,
+    "summary": "转载 / Curated repost from river.ai. Hacker News score 1108, 267 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51136885",
+    "fetched_at": "2027-01-02T07:57:26Z",
+    "title_zh": "River-1-Base：2.66 万亿参数开放权重模型"
   },
   {
     "title": "\"Good Enough\" Local Inference on Mac",
@@ -99,17 +187,6 @@
     "title_zh": "Optimus Gen 3 踢足球 [视频]"
   },
   {
-    "title": "River-1-Base: 2.66T-parameter open-weight model",
-    "url": "https://river.ai/river-1-base",
-    "source": "river.ai",
-    "date": "2026-12-31",
-    "repost": true,
-    "summary": "转载 / Curated repost from river.ai. Hacker News score 821, 196 comments. Click through to read the original article.",
-    "discussion_url": "https://news.ycombinator.com/item?id=51136885",
-    "fetched_at": "2027-01-01T08:37:36Z",
-    "title_zh": "River-1-Base：2.66T参数开放重量模型"
-  },
-  {
     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
     "source": "reddit.com",
@@ -195,6 +272,17 @@
     "summary": "转载 / Curated repost from twitter.com. Hacker News score 286, 134 comments. Click through to read the original article.",
     "discussion_url": "https://news.ycombinator.com/item?id=51114459",
     "fetched_at": "2026-12-30T08:06:33Z"
+  },
+  {
+    "title": "The Bell: A Muon Detecting Christmas Ornament",
+    "url": "https://github.com/idlehandsdev/the-bell",
+    "source": "github.com",
+    "date": "2026-12-29",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 158, 19 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51111830",
+    "fetched_at": "2027-01-02T07:57:36Z",
+    "title_zh": "The Bell：一款能探测μ粒子的圣诞饰品"
   },
   {
     "title": "Reverse engineering the Loona pet robot's local protocol",
@@ -342,6 +430,17 @@
     "discussion_url": "https://news.ycombinator.com/item?id=51097445",
     "fetched_at": "2026-12-29T08:32:07Z",
     "title_zh": "删除 Claude 的欺诈预防测试"
+  },
+  {
+    "title": "Vim flaw allows Linux, macOS command execution when opening files",
+    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+    "source": "github.com",
+    "date": "2026-12-28",
+    "repost": true,
+    "summary": "转载 / Curated repost from github.com. Hacker News score 226, 65 comments. Click through to read the original article.",
+    "discussion_url": "https://news.ycombinator.com/item?id=51092557",
+    "fetched_at": "2027-01-02T07:57:21Z",
+    "title_zh": "Vim漏洞导致在打开文件时可执行Linux、macOS命令"
   },
   {
     "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
